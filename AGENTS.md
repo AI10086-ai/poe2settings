@@ -79,3 +79,17 @@ Google 不反 AI，反的是**没有人工作价值的规模化 AI 内容**。
 
 1. **不要用 CDN 动态加载 Tailwind**：`https://cdn.tailwindcss.com` 会做版本重定向，Google 爬虫会报"重定向错误"。改用预编译的 CSS 文件或直接写内联样式来解决
 2. **所有页面链接必须使用无后缀 URL**：Cloudflare Pages 会自动把 `.html` 结尾的 URL 重定向到无后缀版（如 `privacy.html` → `/privacy`），Google Search Console 会因此报"网页自动重定向"警告。创建新页面时，footer/nav 链接统一用 `href="privacy"` / `href="/privacy"` 格式，sitemap.xml 中的 URL 也不能带 `.html`
+
+
+---
+
+## 版本管理规范（所有协作者 / Agent 必读）
+
+本仓库的版本管理规则，任何人（包括 AI agent）修改本站都必须遵守，目的是让每一次调整都可追溯、可回滚：
+
+1. **生产分支只有一个：`master`**。Cloudflare Pages 从 `master` 自动部署。`main`、`adsense-verification-code`、`cloudflare/workers-autoconfig` 都是历史遗留分支，**不要在上面工作**。
+2. **动手前先同步**：`git fetch && git checkout master && git pull`，确认本地与线上一致后再改。禁止用过期副本覆盖线上新内容。
+3. **一个主题一个提交**：一次 commit 只做一类改动（如：只加联系页、只加图表）。提交信息写清「改了什么 + 为什么」，例如 `content: add benchmark charts to GPU guides for AdSense visual-enrichment round`。
+4. **每次改动同步更新 `CHANGELOG.md`**：在「未发布」区记录日期、范围、逐项变更摘要；大轮次整改另写 dated 明细文件（如 `adsense-fix-changelog-2026-11-24.md`）并在 CHANGELOG 中链接。
+5. **里程碑打标签**：一轮整改上线验证后打 annotated tag（如 `v1.0`、`v1.1`），标签信息写明本轮主题。回滚用 `git revert`，不要强推改历史。
+6. **改完必须验证线上**：推送后抽查受影响页面已生效（HTTP 200、内容/图片出现），再打标签收尾。
