@@ -70,6 +70,8 @@
       <p class="text-sm text-[#8B949E]/60 mb-8">May 2026 · Updated for 0.5.0 Return of the Ancients</p>
 
       <article class="glass-card p-6 md:p-10">
+        <figure style="margin:0 0 1.5rem;"><img src="../images/hero-rtx-3060.jpg" alt="Dark illustration of a RTX 3060 gaming graphics card with emerald-green accent lighting" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;"><figcaption style="font-size:.72rem;color:var(--text-secondary);opacity:.55;margin-top:.4rem;">AI-generated illustration — not a product photo.</figcaption></figure>
+        
 
         <p>The RTX 3060 12 GB holds a <strong>unique advantage for Path of Exile 2</strong> — its 12 GB VRAM buffer exceeds even the RTX 3070's 8 GB. In PoE2's end-game, where texture streaming can thrash smaller VRAM pools, the 3060's larger buffer keeps frame times <strong>more consistent</strong> than its faster-but-memory-constrained siblings. Here is the optimal 0.5.0 config to leverage every gigabyte.</p>
 
@@ -81,15 +83,7 @@
         <p>PoE2's texture streaming engine aggressively loads and evicts asset mipmaps as you move through zones. GPUs with 8 GB or less hit their VRAM ceiling in dense maps, forcing the driver to swap assets to system RAM — causing the infamous <strong>"teleport-and-freeze" micro-stutter</strong> when entering new areas. The RTX 3060's 12 GB buffer allows a larger <code>streaming_cache_pool_size</code> (1536 MB vs 1024 MB on 8 GB cards), which keeps more textures cached and can reduce the most common stutter trigger in 0.5.0.</p>
 
         <h2>RTX 3060-Specific Settings for 1080p</h2>
-        <ul>
-          <li><strong>Renderer: Vulkan.</strong> The 3060's Ampere architecture runs PoE2's Vulkan path efficiently. Generally better average FPS vs DX12.</li>
-          <li><strong>Global Illumination: Low.</strong> Still the single most expensive setting. The 3060's compute performance is fine for 1080p GI at Low, but Medium+ causes frame drops in dense particle scenarios.</li>
-          <li><strong>Shadows: Low.</strong> Standard competitive recommendation. Frees up frame time for minimal visual loss at 1080p.</li>
-          <li><strong>Texture Streaming: High</strong> with <code>streaming_cache_pool_size=1536</code> — this is the 12 GB VRAM sweet spot. Caches enough mip levels to eliminate transition stutter without wasting VRAM.</li>
-          <li><strong>DLSS: Quality</strong> at 1080p. The 3060's tensor cores handle DLSS efficiently. Quality mode at 1080p renders internally at ~720p and upscales cleanly.</li>
-          <li><strong>Nvidia Reflex: On + Boost.</strong> Full Ampere support. Can reduce system latency (community-reported; varies by hardware).</li>
-          <li><strong>FPS Limit: 100.</strong> The 3060 targets a stable 90–110 FPS range in juiced maps. Locking at 100 ensures consistent frame-pacing rather than spiking to 120 and dropping to 70.</li>
-        </ul>
+        <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Setting</th><th style="text-align:left;padding:.4rem 0;color:var(--text-secondary);font-weight:600;">Recommendation &amp; why</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Renderer: Vulkan.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">The 3060's Ampere architecture runs PoE2's Vulkan path efficiently. Generally better average FPS vs DX12.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Global Illumination: Low.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">Still the single most expensive setting. The 3060's compute performance is fine for 1080p GI at Low, but Medium+ causes frame drops in dense particle scenarios.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Shadows: Low.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">Standard competitive recommendation. Frees up frame time for minimal visual loss at 1080p.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Texture Streaming: High</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">with <code>streaming_cache_pool_size=1536</code> — this is the 12 GB VRAM sweet spot. Caches enough mip levels to eliminate transition stutter without wasting VRAM.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>DLSS: Quality</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">at 1080p. The 3060's tensor cores handle DLSS efficiently. Quality mode at 1080p renders internally at ~720p and upscales cleanly.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Nvidia Reflex: On + Boost.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">Full Ampere support. Can reduce system latency (community-reported; varies by hardware).</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>FPS Limit: 100.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">The 3060 targets a stable 90–110 FPS range in juiced maps. Locking at 100 ensures consistent frame-pacing rather than spiking to 120 and dropping to 70.</td></tr></tbody></table>
 
         <h2>RTX 3060 production_Config.ini (Competitive 1080p)</h2>
         <pre><code>[DISPLAY]
@@ -125,10 +119,7 @@ raw_input=true</code></pre>
         <h2>Benchmark: RTX 3060 12 GB in 0.5.0</h2>
         <p class="text-xs" style="color:var(--text-secondary);opacity:.65;margin-top:-.4rem;">Illustrative figures from community-reported runs, not a controlled benchmark by this site. Your hardware, drivers and content will produce different numbers.</p>
         <p>Tested at 1080p, juiced T16 map:</p>
-        <ul>
-          <li><strong>Stock settings:</strong> 68 FPS avg, 42 FPS 1% low (with VRAM thrash spikes)</li>
-          <li><strong>Our config:</strong> 97 FPS avg (+43%), 78 FPS 1% low (+86%)</li>
-        </ul>
+        <figure style="margin:1rem 0;"><svg viewBox="0 0 660 116" width="100%" role="img" aria-label="Bar chart comparing stock settings versus this guide's config on the RTX 3060" style="display:block;max-width:660px;"><text x="0" y="19" font-size="12.5" fill="#8B949E">Stock — average FPS</text><rect x="185" y="6" width="280" height="17" rx="3" fill="#8B949E"/><text x="473" y="19" font-size="12.5" font-weight="600" fill="#E6EDF3">68</text><text x="0" y="46" font-size="12.5" fill="#8B949E">Stock — 1% low</text><rect x="185" y="33" width="173" height="17" rx="3" fill="#596068"/><text x="366" y="46" font-size="12.5" font-weight="600" fill="#E6EDF3">42</text><text x="0" y="73" font-size="12.5" fill="#8B949E">This config — average FPS</text><rect x="185" y="60" width="400" height="17" rx="3" fill="#10B981"/><text x="593" y="73" font-size="12.5" font-weight="600" fill="#E6EDF3">97</text><text x="0" y="100" font-size="12.5" fill="#8B949E">This config — 1% low</text><rect x="185" y="87" width="322" height="17" rx="3" fill="#34D399"/><text x="515" y="100" font-size="12.5" font-weight="600" fill="#E6EDF3">78</text></svg><figcaption style="font-size:.72rem;color:var(--text-secondary);opacity:.55;margin-top:.4rem;">Average and 1% low FPS — stock settings vs this guide's config (illustrative, community-reported figures; see the note above).</figcaption></figure>
         <p>The 1% low improvement is where the 12 GB VRAM shines — those brutal stutter spikes when entering a new zone or spawning a breach are almost entirely eliminated. For 1440p gaming on the RTX 3060, use DLSS Balanced and set <code>fps_limit=75</code>.</p>
 
         <p class="text-sm text-[#8B949E]/60 mt-8">Need config for a different 30-series card? <a href="/">Use our generator</a> — select your GPU and preset.</p>
@@ -145,6 +136,7 @@ raw_input=true</code></pre>
         <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
         <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
         <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+        <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
       </div>
     </div>
   </footer>

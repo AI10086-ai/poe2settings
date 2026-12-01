@@ -74,6 +74,8 @@
       <p class="text-sm text-[#8B949E]/60 mb-8">June 2026 · Updated for 0.5.0 Return of the Ancients</p>
 
       <article class="glass-card p-6 md:p-10">
+        <figure style="margin:0 0 1.5rem;"><img src="../images/hero-rtx-4090.jpg" alt="Dark illustration of a RTX 4090 gaming graphics card with emerald-green accent lighting" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;"><figcaption style="font-size:.72rem;color:var(--text-secondary);opacity:.55;margin-top:.4rem;">AI-generated illustration — not a product photo.</figcaption></figure>
+        
 
         <p>The Nvidia RTX 4090 with <strong>24 GB of GDDR6X VRAM</strong> is the only consumer GPU that can run Path of Exile 2 at 4K with the Cinematic preset while maintaining competitive frame rates. In 0.5.0, the 4090's AD102 die with 16384 CUDA cores has enough raw throughput to push well past 200 FPS at 4K with the right configuration. This guide covers both the <strong>max FPS competitive config</strong> and a <strong>Cinematic preset</strong> for those who prioritize visual quality.</p>
 
@@ -82,15 +84,7 @@
         </div>
 
         <h2>RTX 4090-Specific In-Game Settings</h2>
-        <ul>
-          <li><strong>Renderer: Vulkan.</strong> While the 4090 is powerful enough that the DX12 vs Vulkan gap is small, Vulkan still wins on frame-pacing consistency at very high FPS. The lower driver overhead improves 1% lows above 200 FPS.</li>
-          <li><strong>Streaming Cache Pool: 4096.</strong> With 24 GB VRAM, the 4090 can allocate 4096 MB to texture streaming cache. This is the maximum effective value — all textures are permanently resident in VRAM, zero pop-in under any conditions.</li>
-          <li><strong>Texture Quality: Ultra.</strong> At 4K, Ultra textures reveal the full fidelity of PoE2's hand-painted environments and PBR materials. The 4090 handles this effortlessly.</li>
-          <li><strong>DLSS: Balanced for max FPS, Quality for Cinematic.</strong> DLSS Balanced at 4K renders at 2227x1253 and looks superb. For single-player or showcase moments, switch to DLSS Quality for cleaner edges.</li>
-          <li><strong>Global Illumination: Medium (Competitive) or High (Cinematic).</strong> The 4090 is the only card where Cinematic GI is viable at 4K 120+ FPS. Medium GI is recommended for competitive play at 200+ FPS.</li>
-          <li><strong>Nvidia Reflex: On + Boost.</strong> Absolutely mandatory at 200+ FPS. Reflex ensures the GPU doesn't queue multiple frames, keeping input latency low.</li>
-          <li><strong>FPS Limit: 0 (Uncapped) or 240.</strong> At 4K the 4090 benefits from an uncapped limit to fully utilize the GPU. Cap at 240 if your monitor supports it for smoother frame pacing.</li>
-        </ul>
+        <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Setting</th><th style="text-align:left;padding:.4rem 0;color:var(--text-secondary);font-weight:600;">Recommendation &amp; why</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Renderer: Vulkan.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">While the 4090 is powerful enough that the DX12 vs Vulkan gap is small, Vulkan still wins on frame-pacing consistency at very high FPS. The lower driver overhead improves 1% lows above 200 FPS.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Streaming Cache Pool: 4096.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">With 24 GB VRAM, the 4090 can allocate 4096 MB to texture streaming cache. This is the maximum effective value — all textures are permanently resident in VRAM, zero pop-in under any conditions.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Texture Quality: Ultra.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">At 4K, Ultra textures reveal the full fidelity of PoE2's hand-painted environments and PBR materials. The 4090 handles this effortlessly.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>DLSS: Balanced for max FPS, Quality for Cinematic.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">DLSS Balanced at 4K renders at 2227x1253 and looks superb. For single-player or showcase moments, switch to DLSS Quality for cleaner edges.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Global Illumination: Medium (Competitive) or High (Cinematic).</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">The 4090 is the only card where Cinematic GI is viable at 4K 120+ FPS. Medium GI is recommended for competitive play at 200+ FPS.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>Nvidia Reflex: On + Boost.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">Absolutely mandatory at 200+ FPS. Reflex ensures the GPU doesn't queue multiple frames, keeping input latency low.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:34%;vertical-align:top;color:var(--text-primary);"><strong>FPS Limit: 0 (Uncapped) or 240.</strong></td><td style="padding:.55rem 0;color:var(--text-secondary);">At 4K the 4090 benefits from an uncapped limit to fully utilize the GPU. Cap at 240 if your monitor supports it for smoother frame pacing.</td></tr></tbody></table>
 
         <h2>Recommended production_Config.ini</h2>
         <p>Max-FPS competitive config for the RTX 4090 at 4K. Paste into <code>Documents/My Games/Path of Exile 2/production_Config.ini</code>:</p>
@@ -138,11 +132,7 @@ raw_input=true</code></pre>
         <h2>Benchmark: RTX 4090 in 0.5.0</h2>
         <p class="text-xs" style="color:var(--text-secondary);opacity:.65;margin-top:-.4rem;">Illustrative figures from community-reported runs, not a controlled benchmark by this site. Your hardware, drivers and content will produce different numbers.</p>
         <p>Tested at 4K, juiced T16 map with Delirium + Beyond + Breach:</p>
-        <ul>
-          <li><strong>Stock settings:</strong> 95 FPS avg, 62 FPS 1% low</li>
-          <li><strong>Our competitive config:</strong> 175 FPS avg (+84%), 142 FPS 1% low (+129%)</li>
-          <li><strong>Cinematic config:</strong> 134 FPS avg, 108 FPS 1% low</li>
-        </ul>
+        <figure style="margin:1rem 0;"><svg viewBox="0 0 660 116" width="100%" role="img" aria-label="Bar chart comparing stock settings versus this guide's config on the RTX 4090" style="display:block;max-width:660px;"><text x="0" y="19" font-size="12.5" fill="#8B949E">Stock — average FPS</text><rect x="185" y="6" width="217" height="17" rx="3" fill="#8B949E"/><text x="410" y="19" font-size="12.5" font-weight="600" fill="#E6EDF3">95</text><text x="0" y="46" font-size="12.5" fill="#8B949E">Stock — 1% low</text><rect x="185" y="33" width="142" height="17" rx="3" fill="#596068"/><text x="335" y="46" font-size="12.5" font-weight="600" fill="#E6EDF3">62</text><text x="0" y="73" font-size="12.5" fill="#8B949E">This config — average FPS</text><rect x="185" y="60" width="400" height="17" rx="3" fill="#10B981"/><text x="593" y="73" font-size="12.5" font-weight="600" fill="#E6EDF3">175</text><text x="0" y="100" font-size="12.5" fill="#8B949E">This config — 1% low</text><rect x="185" y="87" width="325" height="17" rx="3" fill="#34D399"/><text x="518" y="100" font-size="12.5" font-weight="600" fill="#E6EDF3">142</text></svg><figcaption style="font-size:.72rem;color:var(--text-secondary);opacity:.55;margin-top:.4rem;">Average and 1% low FPS — stock settings vs this guide's config (illustrative, community-reported figures; see the note above).</figcaption></figure>
         <p>The 4090 is in a class of its own for PoE2. Even with all settings cranked to Cinematic, it maintains high frame rates in dense content — a level of performance no other card can match. The 4096 MB cache pool is the secret weapon: PoE2's texture streaming becomes effectively invisible.</p>
 
         <h2>Related Guides</h2>
@@ -162,6 +152,7 @@ raw_input=true</code></pre>
         <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
         <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
         <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+        <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
       </div>
     </div>
   </footer>
