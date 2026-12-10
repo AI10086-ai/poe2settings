@@ -5,6 +5,13 @@
 
 ## 未发布（进行中）
 
+### 2026-12-10 PoE2 1.0 内容更新（官方 1.0.0 补丁说明已发布）
+- 背景：GGG 于 2026-12-08 发布官方 1.0.0 补丁说明，1.0 于 12 月 11 日 11:00 PST（北京时间 12 月 12 日 03:00）上线；Forbidden Rites 联赛已于 12 月 7 日结束。本轮把 1.0 指南页与首页版本口径更新到补丁说明口径。
+- 1.0 指南页（guides/poe2-1-0-full-release-december）：标题/meta/OG/Twitter/JSON-LD 更新为 Shadow & Duelist、Acts 5–6、Conquerors League 口径，dateModified 改为 2026-12-10；导语与 TL;DR 按定稿更新（加入预下载时间与约 150 GB 体积，移除已结束的 Forbidden Rites 活动句）；"What's Confirmed" 整节按补丁说明重写（上线与停服预下载时间、双职业双升华、Atlas 满点 75 点与巅峰 Boss 奖励 6→3 点、63 个新珠宝孔、Duelist 140 / Shadow 166 个新天赋、辅助宝石 80+ / 技能宝石 50+、120+ 新底材、DLSS 4.5 / FSR 4.1 / XeSS 3.0 / XeLL、原生 Mac 客户端）；如实标注 Master at Arms 升华树未写入官方补丁说明、细节待 GGG 补全；「24 区域、18 Boss」与「约 150 GB」按出处标注为 GGG 上线 FAQ；备战清单 §3 改为约 150 GB 完整安装口径、§5 改为补丁说明已发布口径；结尾 Forbidden Rites 一节改为活动已结束、角色已迁移的如实表述；TL;DR 后新增 Exiles HQ（tools.poe2settings.com）上线中心导流框。「Should Your Hardware Bother?」FPS 区间未动（仍为抢先体验外推，待 1.0 实测）。
+- 首页（index.html）：仅标签类更新——title/meta/keywords/OG/Twitter 中的 0.5.5f / Forbidden Rites 改为 1.0.0 Full Release；hero 徽章、标题行、补丁提示改为 1.0.0 口径（中英 i18n 同步）；Patch Verified 数据块改为 1.0.0；三处配置规格 Storage 由 100 GB 改为 150 GB；i18n footer-updated 改为 2026 年 12 月；hero 区下方新增 Exiles HQ 导流条。正文论断（§02 配置建议、§06 builds、§08 生成器说明）本轮未动，留待 1.0 口径专项更新。
+- sitemap.xml：首页与 1.0 指南页 lastmod 更新为 2026-12-10。
+- 收尾对齐：指南页 H1 与新标题统一；首页 og:description 的 0.5.5 口径改为 1.0.0。
+
 ### 2026-11-30 视觉丰富化整改（AdSense 第三轮）
 - 背景：两次审核被拒（官方仅给「符合 AdSense 计划政策」模板原因）。实查确认文字内容已经过多轮优化，但全站 0 张图片、指南跑分只有加粗文字、无图表，观感像批量文字页。
 - 计划：全站指南配插画头图；GPU 指南跑分改为柱状图、设置列表改为对照表；发布联系页（contact.html 已备好但从未上线）；全站页脚补 Contact 链接；sitemap 补 /contact。
