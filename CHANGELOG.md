@@ -5,6 +5,12 @@
 
 ## 未发布（进行中）
 
+### 2026-12-10（二）AdSense 整改任务书无争议三项（T1 / T8 页脚 / T6）
+- 背景：站长转交第三方《poe2settings.com 整改任务书（AdSense 过审）》（检查日期 2026-12-10），经复核后先行执行其中无争议、不依赖站长补充信息的三项；删数字（T2）、精简指南（T3）、生成器核实（T4）等需站长拍板的项目未动，任何数字、表格、页面均未删除。
+- T1 清除"真实测试"类不实措辞：按任务书 grep 口径全站命中 27 处（首页正文与中英 i18n、guides/index、beginner-builds、best-endgame-settings、dx12-vs-vulkan、gtx-1660 / rx-7800xt / rx-7900xtx 三篇 GPU 指南），逐处替换——"Real benchmark data / our real benchmark data" 改为社区报告口径并注明非本站实测；"based on our timed zone-transition tests" 改为 "community reports suggest"（原 ~25% 数字按要求保留未动）；"battle-tested" 改 "community-sourced"；首页统计卡 "Patch Verified" 改为 "Reviewed for patch 1.0.0"；"validated on patch 0.5.5f" 改 "reviewed against patch 0.5.5f notes"；"League-start verified" legend 项及其 i18n 键整条删除；GPU 指南模板句 "These values are tested on..." 改 "Community-sourced settings for..."；其余 "tested on" 改中性说法。i18n zh 条目同步去除实测含义。验收：任务书 grep 在全部 *.html 中 0 命中，index.html 内嵌 JS 语法校验通过。
+- T8 页脚补 Contact：首页页脚此前无任何 Contact 链接（指南页页脚已有），新增 /contact 链接（href 与样式与指南页一致），并新增 i18n 键 footer-contact（en "Contact" / zh "联系我们"）；页脚其他内容未动。
+- T6 pages.dev 跳转：新增 functions/_middleware.js——主机名为 poe2settings.pages.dev 时 301 跳转到 poe2settings.com 的相同路径，预览部署子域名不受影响，其余请求放行。部署后需按任务书验证 curl -I https://poe2settings.pages.dev/guides/ 返回 301。
+
 ### 2026-12-10 PoE2 1.0 内容更新（官方 1.0.0 补丁说明已发布）
 - 背景：GGG 于 2026-12-08 发布官方 1.0.0 补丁说明，1.0 于 12 月 11 日 11:00 PST（北京时间 12 月 12 日 03:00）上线；Forbidden Rites 联赛已于 12 月 7 日结束。本轮把 1.0 指南页与首页版本口径更新到补丁说明口径。
 - 1.0 指南页（guides/poe2-1-0-full-release-december）：标题/meta/OG/Twitter/JSON-LD 更新为 Shadow & Duelist、Acts 5–6、Conquerors League 口径，dateModified 改为 2026-12-10；导语与 TL;DR 按定稿更新（加入预下载时间与约 150 GB 体积，移除已结束的 Forbidden Rites 活动句）；"What's Confirmed" 整节按补丁说明重写（上线与停服预下载时间、双职业双升华、Atlas 满点 75 点与巅峰 Boss 奖励 6→3 点、63 个新珠宝孔、Duelist 140 / Shadow 166 个新天赋、辅助宝石 80+ / 技能宝石 50+、120+ 新底材、DLSS 4.5 / FSR 4.1 / XeSS 3.0 / XeLL、原生 Mac 客户端）；如实标注 Master at Arms 升华树未写入官方补丁说明、细节待 GGG 补全；「24 区域、18 Boss」与「约 150 GB」按出处标注为 GGG 上线 FAQ；备战清单 §3 改为约 150 GB 完整安装口径、§5 改为补丁说明已发布口径；结尾 Forbidden Rites 一节改为活动已结束、角色已迁移的如实表述；TL;DR 后新增 Exiles HQ（tools.poe2settings.com）上线中心导流框。「Should Your Hardware Bother?」FPS 区间未动（仍为抢先体验外推，待 1.0 实测）。
