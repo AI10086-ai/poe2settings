@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
+  <title>Best PoE2 Settings for Budget GPUs — GTX 1060, GTX 1660 & RTX 3050 (1.0.0)</title>
+  <meta name="description" content="Path of Exile 2 settings for GTX 1060, GTX 1660 and RTX 3050 in 1.0.0: VRAM-safe texture choices, DLSS vs FSR vs XeSS logic, renderer advice and stutter troubleshooting for 4–6 GB cards." />
+  <meta name="keywords" content="PoE2, GTX 1060, GTX 1660, RTX 3050, budget GPU, settings, 1.0.0, DLSS, FSR, XeSS, Vulkan, VRAM" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://poe2settings.com/guides/poe2-settings-budget-gpu" />
+  <meta property="og:title" content="Best PoE2 Settings for Budget GPUs — GTX 1060, GTX 1660 & RTX 3050 (1.0.0)" />
+  <meta property="og:description" content="Path of Exile 2 settings for GTX 1060, GTX 1660 and RTX 3050 in 1.0.0: VRAM-safe texture choices, DLSS vs FSR vs XeSS logic, renderer advice and stutter troubleshooting for 4–6 GB cards." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
+  <meta property="og:url" content="https://poe2settings.com/guides/poe2-settings-budget-gpu" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
+  <meta name="twitter:title" content="Best PoE2 Settings for Budget GPUs — GTX 1060, GTX 1660 & RTX 3050 (1.0.0)" />
+  <meta name="twitter:description" content="Path of Exile 2 settings for GTX 1060, GTX 1660 and RTX 3050 in 1.0.0: VRAM-safe texture choices, DLSS vs FSR vs XeSS logic, renderer advice and stutter troubleshooting for 4–6 GB cards." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Best PoE2 Settings for Budget GPUs — GTX 1060, GTX 1660 & RTX 3050 (1.0.0)",
+    "description": "Path of Exile 2 settings for GTX 1060, GTX 1660 and RTX 3050 in 1.0.0: VRAM-safe texture choices, DLSS vs FSR vs XeSS logic, renderer advice and stutter troubleshooting for 4–6 GB cards.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11"
+  }
+  </script>
+  <link rel="stylesheet" href="../assets/tailwind.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+    :root { --bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6); }
+    * { margin:0;padding:0;box-sizing:border-box; }
+    body { font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased; }
+    .glass { background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px; }
+    .glass-card { background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px; }
+    .nav-link { color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s; }
+    .nav-link:hover { color:var(--text-primary); }
+    ::selection { background:rgba(16,185,129,.25);color:#fff; }
+    ::-webkit-scrollbar { width:8px; } ::-webkit-scrollbar-track { background:var(--bg-primary); } ::-webkit-scrollbar-thumb { background:#1E293B;border-radius:4px; }
+    article h2 { color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem; }
+    article h3 { color:var(--text-primary);font-size:1.1rem;font-weight:600;margin-top:1.75rem;margin-bottom:.6rem; }
+    article p { color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem; }
+    article ul, article ol { color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem; }
+    article li { margin-bottom:.4rem; }
+    article strong { color:var(--text-primary); }
+    article a { color:var(--accent-blue); }
+    article a:hover { text-decoration:underline; }
+    article code { color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem; }
+    article pre { background:#0B0F1A;border:1px solid rgba(255,255,255,.04);border-radius:12px;padding:1.25rem;overflow-x:auto;margin-bottom:1rem; }
+    article pre code { background:none;padding:0;font-size:.8rem;color:var(--text-secondary); }
+  </style>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+</head>
+<body>
+  <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
+    <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
+      <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
+      <div class="flex items-center gap-6">
+        <a href="/" class="nav-link">Config Generator</a>
+        <a href="poe2-1-0-full-release-december" class="nav-link">1.0 Guide</a>
+        <a href="/guides/" class="nav-link">All Guides</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-28 pb-20 px-4 md:px-8">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">GPU Guide &mdash; Budget / Older Cards</div>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">Best PoE2 Settings for Budget GPUs — GTX 1060, GTX 1660 & RTX 3050 (1.0.0)</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">December 2026 &middot; Reviewed against the 1.0.0 patch notes</p>
+
+      <article class="glass-card p-6 md:p-10">
+        <figure style="margin:0 0 1.5rem;"><img src="../images/hero-gtx-1660.jpg" alt="Dark illustration of a budget gaming graphics card with emerald-green accent lighting" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;"></figure>
+
+
+        <p>Path of Exile 2 on a GTX 1060, GTX 1660 or RTX 3050 is a memory-management exercise first and a graphics-settings exercise second. All three cards sit in the 4&ndash;6 GB VRAM class in their common variants (the 1060 also shipped as a 3 GB model, the 3050 as 6 GB and 8 GB models), and PoE2's texture streaming system will happily fill whatever pool it is given. When VRAM runs out, the driver starts paging assets through system RAM over the PCIe bus, and that is when you feel the classic budget-card symptoms: a hitch as a new monster type appears, blurry textures that sharpen a second late, and frame times that collapse for a moment when a Breach or Delirium mirror opens. Every recommendation below is ordered around one principle: <strong>protect the VRAM budget first, then spend whatever frame time is left on resolution</strong>.</p>
+        <p>This guide was reviewed against the 1.0.0 patch notes. Two 1.0.0 changes matter here. Grinding Gear Games states that 1.0.0 improves CPU performance by up to 25% &mdash; that is GGG's own figure, quoted here as an official claim rather than a guarantee for your machine &mdash; and older budget GPUs are usually paired with older CPUs, so any CPU-side relief helps frame pacing in dense maps. The 1.0.0 notes also add DLSS 4.5, FSR 4.1 and XeSS 3.0 to the upscaling menu, although, as explained below, which of those your card can actually use depends on its architecture.</p>
+
+        <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
+          <p class="text-sm" style="margin-bottom:0;"><strong>Use our interactive <a href="/">PoE2 Config Generator</a></strong> &mdash; pick the low-end preset to get a starting config, then apply the VRAM and upscaling logic from this guide for your exact card.</p>
+        </div>
+
+        <h2>Three Cards, Three Different Problems</h2>
+        <p>Although these cards share a tier, they fail in different ways, and the fix differs accordingly. The <strong>GTX 1060 (Pascal)</strong> has no Tensor cores and no hardware path for DLSS, and its shader throughput is the lowest of the three; it is compute-limited and memory-limited at the same time, so render scale does most of the work. The <strong>GTX 1660 / 1660 Super (Turing without RT or Tensor cores)</strong> has meaningfully more shader headroom than the 1060 but the same 6 GB ceiling and still no DLSS, so it can hold native 1080p in lighter content yet still stutters when texture streaming spills. The <strong>RTX 3050 (Ampere)</strong> is the only one of the three with Tensor cores, which unlocks DLSS upscaling &mdash; the single most valuable tool in this tier &mdash; but its narrow memory bus and, on the 6 GB variant, the same small pool mean DLSS does not excuse careless texture settings. If you own the 8 GB 3050, treat the VRAM advice as one step more relaxed; if you own a 3 GB 1060 or a 4 GB laptop variant, treat it as one step stricter and expect to lean on render scale harder.</p>
+
+        <h2>Recommended Settings for 1080p</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Setting</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Recommendation &amp; why</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Renderer: Vulkan</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Start with Vulkan on all three cards. Community reports on Pascal and Turing consistently describe steadier frame pacing under Vulkan, whose explicit command submission reduces driver overhead on older Nvidia architectures. DX12 is worth one comparison run if Vulkan gives you shader-compilation hitches after a patch &mdash; see the <a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan guide</a> &mdash; but do not switch back and forth daily; each renderer rebuilds its own shader cache.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Global Illumination: Off / Low</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">GI is the most expensive single pass in the options menu because it traces signed-distance-field data for ambient light. On this tier that frame time is better spent on resolution. Off on the 1060, Low at most on the 1660 and 3050, and if you must choose between GI and a higher render scale, choose render scale.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Shadow Quality: Low</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Shadow maps cost both GPU time and VRAM. Low keeps grounding shadows under characters and monsters, which is what you actually read during combat, without the cascade cost of higher settings.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Reflections &amp; Post-processing: Off</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Screen-space reflections and stacked post effects are per-pixel costs that scale with resolution and add little readability in a top-down action RPG. Turn them off and reclaim the budget.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Texture Quality: Medium, Streaming: High</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">This pairing is deliberate. Medium textures cap the size of each asset, while High streaming keeps the loader aggressive so the assets you do use arrive early. High textures on 6 GB is the most common self-inflicted cause of spill stutter in this tier.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Lighting Quality: Low&ndash;Medium</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Medium is affordable on the 1660 and 3050 once GI is off; the 1060 should stay at Low so particle-heavy skills keep some headroom.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Frame-rate cap: match a pace you can hold</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">A cap your card can sustain in a dense map feels smoother than an uncapped rate that swings widely, and it leaves thermal and power headroom on older coolers. Many players in this tier cap at their monitor's refresh rate divided down to a stable step; adjust after watching the in-game performance graph in your worst content, not in town.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Engine Multithreading: depends on CPU</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">On a modern 6-core CPU leave it on. On the older quad-cores these cards are often paired with, community reports are mixed: thread synchronisation can cost more than it saves. Change it alone, restart, and compare the same map type.</td></tr></tbody></table>
+        <h2>Resolution and Upscaling Logic</h2>
+        <p>Upscaling is where the three cards genuinely diverge. The <strong>RTX 3050</strong> should use DLSS: with 1.0.0's DLSS 4.5 in the menu, the Quality preset at 1080p renders internally below native resolution and reconstructs the image with the Tensor cores, which is generally cleaner than a plain render-scale reduction at the same internal resolution. Balanced is a reasonable step for juiced endgame maps; Performance at 1080p starts from such a low internal resolution that ground effects and item text lose definition, so treat it as a last resort. The <strong>GTX 1060 and 1660</strong> cannot use DLSS at all. Their options are FSR, XeSS or plain render scaling. FSR 4.1 arrives with 1.0.0, but availability of the newest FSR model depends on GPU and driver support, so check what the menu actually offers on your card; where only earlier FSR modes or XeSS are exposed, the same preset logic applies &mdash; Quality first, Balanced when a map type demands it. XeSS is worth comparing against FSR on the GTX cards because its reconstruction behaves differently on particle edges; pick whichever keeps ground-effect boundaries readable for you, since readability, not sharpness in a screenshot, is what keeps you alive.</p>
+        <p>Plain render scale (for example 75% at 1080p) remains a valid fallback and combines with nothing else &mdash; do not stack render scale under an upscaler, because you would be reconstructing from an already reduced image. A sensible order of operations when a map feels heavy: first confirm texture settings are not spilling, then drop the upscaler one preset, then reduce render scale only if you are not using an upscaler.</p>
+
+        <h2>Scene Profiles: Town, Mapping, Juiced Endgame</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Scene</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">What actually limits you</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Adjustment</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Town / hideout</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Other players' cosmetics and asset variety; VRAM churn rather than shader load.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Keep your mapping settings. If town alone hitches, lower Texture Quality one step before touching anything else, and see the <a href="poe2-town-fps-fix">town performance guide</a>.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Campaign &amp; regular mapping</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Balanced GPU load; the tier's comfort zone at 1080p with the table above.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">1060: upscaler Balanced or 75% scale. 1660: Quality upscaling or native with GI off. 3050: DLSS Quality.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Juiced endgame (Delirium, Breach, Beyond stacked)</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Particle overdraw plus CPU simulation of hundreds of entities; both frame time and VRAM spike together.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Drop the upscaler one preset for the session, keep GI and reflections off, and consider a lower frame-rate cap for pacing. If the CPU graph saturates first, graphics settings will not fix it &mdash; read the <a href="poe2-cpu-bottleneck-fix">CPU bottleneck guide</a>.</td></tr></tbody></table>
+        <h2>Troubleshooting Drops and Stutter on Budget Cards</h2>
+        <ol>
+          <li><strong>Separate stutter from low frame rate.</strong> Open the in-game performance graph. A GPU line pinned at the top means settings or resolution; spikes on the CPU line during pack explosions mean simulation load; a flat graph with visible hitches usually means asset streaming or shader compilation.</li>
+          <li><strong>Check VRAM pressure before anything else.</strong> If hitches coincide with new areas, new monster types or opening a strongbox, suspect texture spill: Texture Quality to Medium (Low on 3&ndash;4 GB cards), confirm streaming is on, and close browser tabs and overlays that reserve GPU memory.</li>
+          <li><strong>Expect patch-day shader stutter.</strong> After a major patch the shader cache rebuilds, and the first run through each area type can hitch on any card. Judge your settings on the second run, not the first.</li>
+          <li><strong>Watch thermals and clocks on older cards.</strong> A 1060 with dried thermal paste may downclock ten minutes into a session, which looks exactly like a settings problem. If performance decays over time rather than by area, check temperatures before changing options.</li>
+          <li><strong>Change one variable at a time.</strong> Renderer, upscaler preset and texture quality all interact. One change, same map type, then decide.</li>
+        </ol>
+        <p>For driver-level options that sit outside the game &mdash; power management mode, shader cache size, low-latency modes &mdash; see the <a href="poe2-driver-settings">driver settings guide</a>, and for how much system RAM this tier wants alongside a small VRAM pool, the <a href="poe2-ram-requirements">RAM requirements guide</a>.</p>
+
+        <h2>About production_Config.ini on This Tier</h2>
+        <p>Community guides for these cards often circulate a <code>production_Config.ini</code> snippet (in <code>Documents/My Games/Path of Exile 2/</code>) with keys such as a reduced streaming cache pool. Treat those keys as <strong>community-reported</strong>, not verified: key names and accepted values are not officially documented, the game may rewrite or ignore values it does not recognise, and a cache pool sized for one card can starve another. The safe workflow is to set everything you can in the in-game menu first, back up the file before editing it, change one key at a time, and confirm the game keeps the value after a restart. If a config you downloaded sets texture or cache values far above what this guide recommends for 4&ndash;6 GB, that mismatch &mdash; not your card &mdash; is the likely cause of spill stutter.</p>
+        <p>Related reading: <a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan</a>, <a href="poe2-cpu-bottleneck-fix">CPU bottleneck fix</a>, <a href="poe2-best-endgame-settings">best endgame settings</a>, and the <a href="/guides/">full guides index</a> for the mainstream and high-end tiers if you upgrade.</p>
+
+
+        <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">This guide is based on how the official graphics options work, the rendering pipeline behind them, and community-reported behaviour on each card tier. It does not promise a specific frame rate: your CPU, driver version, resolution and the content you run will decide the result. Settings reviewed against the 1.0.0 patch notes.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p>
+      <div class="flex gap-4 text-xs">
+        <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
+        <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
+        <a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a>
+        <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+        <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

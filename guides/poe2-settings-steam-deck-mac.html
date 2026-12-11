@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
+  <title>Best PoE2 Settings for Steam Deck & Mac — Unified Memory and Thermal Guide (1.0.0)</title>
+  <meta name="description" content="Path of Exile 2 settings for Steam Deck and Apple Silicon Mac in 1.0.0: render scale and FSR/XeSS choices, unified-memory texture budgeting, frame-rate caps for thermals, and stutter troubleshooting." />
+  <meta name="keywords" content="PoE2, Steam Deck, Mac, Apple Silicon, M1 Pro, M2, M3, M4, settings, 1.0.0, FSR, XeSS, Vulkan, handheld" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://poe2settings.com/guides/poe2-settings-steam-deck-mac" />
+  <meta property="og:title" content="Best PoE2 Settings for Steam Deck & Mac — Unified Memory and Thermal Guide (1.0.0)" />
+  <meta property="og:description" content="Path of Exile 2 settings for Steam Deck and Apple Silicon Mac in 1.0.0: render scale and FSR/XeSS choices, unified-memory texture budgeting, frame-rate caps for thermals, and stutter troubleshooting." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
+  <meta property="og:url" content="https://poe2settings.com/guides/poe2-settings-steam-deck-mac" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
+  <meta name="twitter:title" content="Best PoE2 Settings for Steam Deck & Mac — Unified Memory and Thermal Guide (1.0.0)" />
+  <meta name="twitter:description" content="Path of Exile 2 settings for Steam Deck and Apple Silicon Mac in 1.0.0: render scale and FSR/XeSS choices, unified-memory texture budgeting, frame-rate caps for thermals, and stutter troubleshooting." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Best PoE2 Settings for Steam Deck & Mac — Unified Memory and Thermal Guide (1.0.0)",
+    "description": "Path of Exile 2 settings for Steam Deck and Apple Silicon Mac in 1.0.0: render scale and FSR/XeSS choices, unified-memory texture budgeting, frame-rate caps for thermals, and stutter troubleshooting.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11"
+  }
+  </script>
+  <link rel="stylesheet" href="../assets/tailwind.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+    :root { --bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6); }
+    * { margin:0;padding:0;box-sizing:border-box; }
+    body { font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased; }
+    .glass { background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px; }
+    .glass-card { background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px; }
+    .nav-link { color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s; }
+    .nav-link:hover { color:var(--text-primary); }
+    ::selection { background:rgba(16,185,129,.25);color:#fff; }
+    ::-webkit-scrollbar { width:8px; } ::-webkit-scrollbar-track { background:var(--bg-primary); } ::-webkit-scrollbar-thumb { background:#1E293B;border-radius:4px; }
+    article h2 { color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem; }
+    article h3 { color:var(--text-primary);font-size:1.1rem;font-weight:600;margin-top:1.75rem;margin-bottom:.6rem; }
+    article p { color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem; }
+    article ul, article ol { color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem; }
+    article li { margin-bottom:.4rem; }
+    article strong { color:var(--text-primary); }
+    article a { color:var(--accent-blue); }
+    article a:hover { text-decoration:underline; }
+    article code { color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem; }
+    article pre { background:#0B0F1A;border:1px solid rgba(255,255,255,.04);border-radius:12px;padding:1.25rem;overflow-x:auto;margin-bottom:1rem; }
+    article pre code { background:none;padding:0;font-size:.8rem;color:var(--text-secondary); }
+  </style>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+</head>
+<body>
+  <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
+    <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
+      <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
+      <div class="flex items-center gap-6">
+        <a href="/" class="nav-link">Config Generator</a>
+        <a href="poe2-1-0-full-release-december" class="nav-link">1.0 Guide</a>
+        <a href="/guides/" class="nav-link">All Guides</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-28 pb-20 px-4 md:px-8">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">Device Guide &mdash; Steam Deck / Mac</div>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">Best PoE2 Settings for Steam Deck & Mac — Unified Memory and Thermal Guide (1.0.0)</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">December 2026 &middot; Reviewed against the 1.0.0 patch notes</p>
+
+      <article class="glass-card p-6 md:p-10">
+        <figure style="margin:0 0 1.5rem;"><img src="../images/hero-steam-deck.jpg" alt="Dark illustration of a handheld gaming device with emerald-green accent lighting" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;"></figure>
+
+
+        <p>Steam Deck and Mac look like unrelated platforms, but for Path of Exile 2 settings they share the same underlying problem: <strong>unified memory and a thermal ceiling</strong>. On both, the GPU shares one pool of RAM with the CPU, and on both, sustained performance is decided less by peak specifications than by how much heat the chassis can shed ten minutes into a map. That is why this guide treats them together: the settings logic &mdash; modest render scale, disciplined texture memory, a frame-rate cap chosen for pacing and thermals rather than bragging rights &mdash; is the same, even though the operating systems and upscalers differ.</p>
+        <p>This guide was reviewed against the 1.0.0 patch notes. GGG states CPU performance improves by up to 25% in 1.0.0 and that memory use is reduced; those are official claims quoted here, and both matter disproportionately on handheld and laptop hardware where CPU and memory are shared resources. The 1.0.0 notes also add DLSS 4.5, FSR 4.1 and XeSS 3.0 to the upscaling menu; on Steam Deck and Mac, FSR and XeSS are the relevant options, subject to what each platform's build exposes.</p>
+
+        <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
+          <p class="text-sm" style="margin-bottom:0;"><strong>Use our interactive <a href="/">PoE2 Config Generator</a></strong> &mdash; the low-end / handheld preset is the right starting point for both platforms, then apply the thermal and memory logic below.</p>
+        </div>
+
+        <h2>Steam Deck: Configure for Pacing, Not Peaks</h2>
+        <p>The Steam Deck runs PoE2 through Proton on a 15 W-class APU with 16 GB of unified memory at an 800p panel. Two consequences follow. First, the renderer choice is effectively made for you: <strong>Vulkan</strong> is the native path, while DirectX options would add a translation layer on top of Proton. Second, the frame-rate cap is a thermal and battery decision as much as a visual one. A cap the APU can hold in dense content keeps clocks, fan noise and battery drain predictable; an uncapped setup that surges in campaign areas and collapses in a Breach feels worse and drains faster. Many Deck players settle on a cap in the 30&ndash;45 range depending on content and whether they are plugged in &mdash; choose based on your worst regular content, not on town.</p>
+        <p>Render scale does the heavy lifting. At 800p output with FSR (or XeSS, if you prefer its edge behaviour) at a Balanced-class preset, the internal render drops to a pixel count the APU can sustain with particles on screen. Texture Quality Medium with streaming on respects the shared 16 GB pool, which must also hold the game, Proton and the operating system. Global Illumination Off, shadows Low, reflections and post-processing Off: on handheld silicon those passes compete directly with the particle rendering that keeps you alive. Audio voice counts are a CPU setting in disguise; reducing concurrent voices is a legitimate lever on a 4-core APU when dense packs hitch.</p>
+
+        <h2>Mac: Apple Silicon, Retina Panels and Heat</h2>
+        <p>GGG's stated Mac baseline for 1.0.0 covers M1 Pro and M2-class chips and newer; base M1 and Intel Macs are outside that baseline, and no settings guide changes that. Within the supported range, the defining trap is the Retina panel: its native resolution is far denser than what the GPU can drive in a particle-heavy map, so the first decision is to render at 1080p-class output (1440p on stronger Pro/Max chips) with 75&ndash;85% render scale or an upscaler preset, rather than native panel resolution. Unified memory cuts both ways: bandwidth is excellent, but an 8 GB machine shares that pool between CPU, GPU and macOS, so it should use Medium textures and conservative streaming choices like a low-VRAM PC; 16 GB and above can follow the standard table below.</p>
+        <p>Heat is the second boss. Fanless MacBook Air models will throttle in sustained mapping regardless of settings, so a lower frame-rate cap (many players use 30 on Air-class machines, 60 on actively cooled Pro/Max models) buys consistent pacing instead of a fast first map and a slow third one. Play plugged in, give the chassis airflow, and treat a mid-session performance decay as a thermal signal: lower render scale before anything else.</p>
+
+        <h2>Recommended Settings for Both Platforms</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Setting</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Steam Deck</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Mac (Apple Silicon)</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Renderer</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Vulkan (native path under Proton)</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Default/native renderer for the Mac build; do not chase PC renderer advice that does not apply</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Output resolution</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">800p (panel native)</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">1080p; 1440p on M-series Pro/Max with headroom. Not native Retina</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Upscaling / render scale</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">FSR Balanced-class preset, or ~75% render scale</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">75&ndash;85% render scale or FSR/XeSS Quality-class preset if exposed</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Global Illumination</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Off</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Low (Low&ndash;Medium only on Pro/Max in light content)</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Shadow Quality</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Low</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Low; Medium on Pro/Max in campaign</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Texture Quality / Streaming</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Medium / streaming on</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Medium on 8 GB, High on 16 GB+ / streaming on</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Reflections &amp; Post-processing</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Off</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Off to Low by chip tier</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Frame-rate cap</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">A pace the APU can hold in dense maps; lower on battery</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">30 on fanless/lower tiers, 60 on cooled Pro/Max; chosen for thermals</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Engine Multithreading</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Off is a reasonable starting point on the 4-core APU; compare alone</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Leave default; change only in isolation if CPU graph suggests it</td></tr></tbody></table>
+        <h2>Scene Profiles</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Scene</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">What limits you</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Adjustment</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Town / hideout</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Cosmetic asset variety loading into shared memory; hitches here are streaming, not shader load.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Keep mapping settings. Town-only problems point at texture quality and shared-memory pressure; see the <a href="poe2-town-fps-fix">town guide</a>.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Campaign &amp; regular mapping</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Sustained GPU+CPU load within the thermal envelope; the designed comfort zone for both platforms.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Deck: 800p with Balanced-class upscaling and your chosen cap. Mac: 1080p-class output, 75&ndash;85% scale, GI Low.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Juiced endgame</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">CPU simulation, particles and heat together. This is where handheld and laptop chassis show their limits first.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Drop upscaler/scale one step for the session, lower the cap rather than accepting swings, and on Mac ensure you are plugged in with airflow. If the CPU graph saturates, see the <a href="poe2-cpu-bottleneck-fix">CPU bottleneck guide</a> &mdash; the logic transfers even though the hardware differs.</td></tr></tbody></table>
+        <h2>Troubleshooting Drops and Stutter</h2>
+        <ol>
+          <li><strong>Separate thermal decay from settings problems.</strong> If the first map is smooth and the third is not, on either platform, suspect heat and power before options. Lower render scale and the cap, improve airflow, and play plugged in.</li>
+          <li><strong>Expect shader-cache stutter after patches.</strong> Major updates rebuild shader caches; first visits to area types hitch while compilation happens. On Steam Deck, Steam's shader pre-caching option can reduce first-visit stutter. Judge settings on repeat runs.</li>
+          <li><strong>Watch shared-memory pressure.</strong> Browsers and chat apps compete for the same pool the GPU streams textures into, especially on 8 GB Macs and the Deck. Close what you do not need while mapping.</li>
+          <li><strong>Use the performance graph to find the limiter.</strong> CPU saturation in dense packs, GPU saturation at your render scale, and streaming hitches with neither saturated each have different fixes; the <a href="poe2-performance-graph-guide">performance graph guide</a> explains the readouts.</li>
+          <li><strong>Change one variable at a time</strong> &mdash; cap, scale and texture quality interact strongly on unified-memory systems, and changing all three teaches you nothing.</li>
+        </ol>
+
+        <h2>About production_Config.ini on Deck and Mac</h2>
+        <p>Handheld and Mac configs circulating in the community include cache-pool and voice-count keys for <code>production_Config.ini</code>. Treat those keys as <strong>community-reported</strong>, not verified: they are not officially documented, each platform build may honour a different subset, and the game may rewrite or ignore values it does not recognise. The safe order is in-game settings first, a backup of the file before any edit, one key at a time, and a restart to confirm the value persists. Be especially wary of desktop configs copied wholesale onto a Deck or an 8 GB Mac &mdash; their texture and cache assumptions were written for discrete VRAM these platforms do not have.</p>
+        <p>Related reading: <a href="poe2-cpu-bottleneck-fix">CPU bottleneck fix</a>, <a href="poe2-town-fps-fix">town performance guide</a>, <a href="poe2-ram-requirements">RAM requirements</a>, <a href="poe2-best-endgame-settings">best endgame settings</a>, and the <a href="/guides/">guides index</a>.</p>
+
+
+        <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">This guide is based on how the official graphics options work, the rendering pipeline behind them, and community-reported behaviour on each card tier. It does not promise a specific frame rate: your CPU, driver version, resolution and the content you run will decide the result. Settings reviewed against the 1.0.0 patch notes.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p>
+      <div class="flex gap-4 text-xs">
+        <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
+        <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
+        <a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a>
+        <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+        <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

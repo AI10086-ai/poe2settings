@@ -4,21 +4,22 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (0.5.0)</title>
-  <meta name="description" content="DirectX 12 vs Vulkan benchmark comparison in Path of Exile 2 0.5.0. Which renderer gives higher FPS on Nvidia, AMD, and Steam Deck? Community-reported figures (not measured by this site)." />
-  <meta name="keywords" content="PoE2, DirectX 12, Vulkan, renderer, benchmark, FPS, Nvidia, AMD, Steam Deck, comparison, 0.5.0" />
+  <title>DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (1.0.0)</title>
+  <meta name="description" content="DirectX 12 vs Vulkan comparison in Path of Exile 2 1.0.0. Which renderer gives higher FPS on Nvidia, AMD, and Steam Deck? Community-reported figures (not measured by this site)." />
+  <meta name="keywords" content="PoE2, DirectX 12, Vulkan, renderer, FPS, Nvidia, AMD, Steam Deck, comparison, 1.0.0" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-dx12-vs-vulkan" />
-  <meta property="og:title" content="DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (0.5.0)" />
-  <meta property="og:description" content="Community-reported figures (not measured by this site) comparing DX12 and Vulkan in PoE2 0.5.0 across Nvidia RTX 30/40, AMD RX 6000/7000, and Steam Deck." />
+  <meta property="og:title" content="DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (1.0.0)" />
+  <meta property="og:description" content="Community-reported figures (not measured by this site) comparing DX12 and Vulkan in PoE2 1.0.0 across Nvidia RTX 30/40, AMD RX 6000/7000, and Steam Deck." />
   <meta property="og:type" content="article" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-dx12-vs-vulkan" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <meta name="twitter:title" content="DirectX 12 vs Vulkan in PoE2 — Which API Gives Better? (0.5.0)" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (0.5.0)","description":"DX12 vs Vulkan benchmark comparison in Path of Exile 2 0.5.0 across Nvidia, AMD, and Steam Deck.","datePublished":"2026-05-25","dateModified":"2026-05-25"}</script>
+  <meta name="twitter:title" content="DirectX 12 vs Vulkan in PoE2 — Which API Gives Better? (1.0.0)" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (1.0.0)","description":"DX12 vs Vulkan comparison in Path of Exile 2 1.0.0 across Nvidia, AMD, and Steam Deck.","datePublished":"2026-05-25","dateModified":"2026-05-25"}</script>
   <link rel="stylesheet" href="../assets/tailwind.css" />
   <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');:root{--bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6);}*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased;}.glass{background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px;}.glass-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px;}.nav-link{color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s;}.nav-link:hover{color:var(--text-primary);}::selection{background:rgba(16,185,129,.25);color:#fff;}::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--bg-primary);}::-webkit-scrollbar-thumb{background:#1E293B;border-radius:4px;}article h2{color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;}article p{color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem;}article ul{color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem;}article li{margin-bottom:.4rem;}article strong{color:var(--text-primary);}article a{color:var(--accent-blue);}article a:hover{text-decoration:underline;}article code{color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem;}article pre{background:#0B0F1A;border:1px solid rgba(255,255,255,.04);border-radius:12px;padding:1.25rem;overflow-x:auto;margin-bottom:1rem;}article pre code{background:none;padding:0;font-size:.8rem;color:var(--text-secondary);}table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-size:.9rem;}th{background:rgba(16,185,129,.08);color:var(--accent-green);font-weight:600;padding:12px 16px;text-align:left;border-bottom:1px solid rgba(16,185,129,.15);}td{padding:12px 16px;border-bottom:1px solid var(--border-subtle);color:var(--text-secondary);}tr:last-child td{border-bottom:none;}tr:hover td{background:rgba(16,185,129,.03);}</style>
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -28,24 +29,24 @@
   <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
     <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
-      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/#guides" class="nav-link">All Guides</a></div>
+      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">Performance Guide</a><a href="/guides/" class="nav-link">All Guides</a></div>
     </div>
   </nav>
 
   <main class="pt-28 pb-20 px-4 md:px-8">
     <div class="max-w-3xl mx-auto">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">Benchmark &mdash; API Comparison</div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-4">DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (0.5.0)</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">May 25, 2026 · Updated for 0.5.0 Return of the Ancients</p>
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">API Comparison</div>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">DirectX 12 vs Vulkan in PoE2 — Which API Gives Better Performance? (1.0.0)</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">May 25, 2026 · Updated December 2026 for 1.0.0 Full Release</p>
 
       <article class="glass-card p-6 md:p-10">
         <p>One of the most common questions from PoE2 players is <strong>"Should I use DirectX 12 or Vulkan?"</strong> The answer depends on your GPU architecture, your driver version, and the content you're running. In 0.5.0, GGG improved both renderers with optimized shader compilation pipelines, so the gap has narrowed — but there are still clear winners depending on your hardware. Here are community-reported figures (not measured by this site).</p>
 
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);"><p class="text-sm" style="margin-bottom:0;"><strong>Not sure what to pick?</strong> Use our <a href="/">PoE2 Config Generator</a> — it auto-selects the best renderer for your GPU.</p></div>
 
-        <h2>Benchmark Results: DX12 vs Vulkan at 1080p</h2>
-        <p class="text-xs" style="color:var(--text-secondary);opacity:.65;margin-top:-.4rem;">Illustrative figures from community-reported runs, not a controlled benchmark by this site. Your hardware, drivers and content will produce different numbers.</p>
-        <p>Community benchmark runs typically use juiced T16 maps with Delirium + Beyond + Breach scarabs in 0.5.0. Lower is better for 1% lows (higher = less stutter).</p>
+        <h2>Community-Reported Results: DX12 vs Vulkan at 1080p</h2>
+        <p class="text-xs" style="color:var(--text-secondary);opacity:.65;margin-top:-.4rem;">Illustrative figures from community-reported 0.5.0-era runs, not controlled measurements by this site; renderer guidance reviewed against the 1.0.0 patch notes. Your hardware, drivers and content will produce different numbers.</p>
+        <p>Community-reported runs typically use juiced T16 maps with Delirium + Beyond + Breach scarabs. Lower is better for 1% lows (higher = less stutter).</p>
 
         <table>
           <tr><th>GPU</th><th>API</th><th>Avg FPS</th><th>1% Low</th><th>Winner</th></tr>
@@ -90,12 +91,12 @@ renderer_type=directx12</code></pre>
         <h2>0.5.0-Specific Notes</h2>
         <p>The 0.5.0 patch introduced optimized pipeline state object (PSO) caching for both renderers. This means <strong>less stutter on first zone entry</strong> regardless of your API choice. However, Vulkan benefited more from this change — community reports suggest the shader compilation stutter reduction is ~25% more pronounced on Vulkan.</p>
 
-        <p class="text-sm text-[#8B949E]/60 mt-8">Need a full config for your specific GPU? Use our <a href="/">Config Generator</a> or browse our <a href="/#guides">GPU-specific guides</a>.</p>
+        <p class="text-sm text-[#8B949E]/60 mt-8">Need a full config for your specific GPU? Use our <a href="/">Config Generator</a> or browse our <a href="/guides/">GPU-specific guides</a>.</p>
               <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">Performance figures throughout this guide are community-reported estimates, not controlled measurements by this site. Your results will vary with driver version, CPU and content.</p>
       </article>
     </div>
   </main>
-  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a></div></div></footer>
 </body>
 </html>

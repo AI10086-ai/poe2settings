@@ -5,6 +5,31 @@
 
 ## 未发布（进行中）
 
+### 2026-12-11 全面整改（续七，验收）
+- 验收自查：T1 原 grep + 变体（We've tested/frame-time measurements/benchmarked/stress tests/were tested/community-tested）在全部 HTML 中 0 命中（frame-time 技术用法保留 30 处）；旧 16 slug 站内残留引用 0；sitemap 34 条全部对应真实文件；站内链接全量解析 0 坏链；HTML 标签配平抽查通过（index.html datalist option 为 HTML5 合法省略闭合）；adsense meta 与页脚 Terms 覆盖全站（404 除外）。contact 页两处"you tested on"改为中性表述使 grep 归零。
+
+### 2026-12-11 全面整改（续六，收尾整合）
+- P0-1 整合：新增 _redirects，旧 16 个 GPU/设备 URL（含 .html 形式共 32 条）301 到对应合并指南；删除旧 16 个 HTML；guides/index 与首页卡片换为 5 张档位卡（指南总数 38→27，含 i18n）；首页 GPU 搜索映射改指向合并页；性能指南/1.0 指南/endgame 指南内链更新；sitemap 按实际文件重建（34 条：首页+/guides/+5 政策页含新增 /terms+27 指南，/guides 带尾斜杠与 canonical 一致，lastmod 统一 2026-12-11，归档页降优先级）。
+
+### 2026-12-11 全面整改（续五）
+- P0-1 方案 A 合并 GPU 页：16 个单薄同质化 GPU/设备页（正文 440–731 词）合并为 5 篇深度指南（正文 1,339–1,751 词）：budget-gpu（GTX 1060/1660、RTX 3050）、mainstream-gpu（RTX 3070/4060、RX 7600）、high-end-gpu（RTX 3060 12GB/3080/4070/4080/4090）、amd-radeon（RX 6800 XT/7800 XT/7900 XTX）、steam-deck-mac。旧页无来源 FPS 图表数字一律删除，设置表保留并给取舍理由，口径为官方机制+社区反馈。
+
+### 2026-12-11 全面整改（续四）
+- P0-3 版本号清理：非 GPU 指南 title/meta/OG/Twitter/JSON-LD/正文当前口径由 0.5.0/0.5.5f 更新为 1.0.0（历史语境如"0.5.0 更新引入"保留）；性能指南导语/章节改 1.0.0 框架，删除"stress tests/actual measurements/48 小时内重测"等实测与过期承诺，数据标注 0.5.0 时期社区报告来源；beginner-builds 标注原型源于 0.5.x、已对照 1.0.0 补丁说明复核及被动树重做 caveat；dx12 数据标注来源时期；首页 §02/§06/§08/§09/§10 版本措辞更新（生成器仅改标签未动逻辑，§02 配置实质未动），删除"1.0 重做后重新评估"过时提示；hotfix 与 forbidden-rites 两篇归档页加 Archive 说明横幅；全站 Community-Tested 改 Community-Sourced、Benchmark 标题改 Comparison 类表述；disclaimer 更新日期改为 December 2026。
+
+### 2026-12-11 全面整改（续三）
+- P1 合规页面：新增 /terms（989 词：使用条款、非 GGG 官方关联、配置修改风险自负、知识产权、联系方式）；privacy 重写——删除"纯客户端不向第三方发送数据"错误表述与未使用的 Google Analytics 段落，准确披露 AdSense Cookie 及 Google 广告设置/隐私政策链接（线上确认无 Cloudflare Analytics beacon，不声称使用任何分析工具），Last updated 更新为 December 2026；contact 扩充至 739 词（配置纠错/投稿/商务广告/版权 DMCA 分类、3–5 工作日回复预期、勿发敏感信息提醒）。
+
+### 2026-12-11 全面整改（续二）
+- P0-2 诚实口径：删除性能指南 "We've tested…frame-time measurements" 夸大实测声明（T1 grep 口径外漏网，全站唯一残留），改为官方机制+社区反馈+无硬件实验室的如实表述，与 About 一致；1.0 指南删除"开服后发布实测 per-GPU 指南"承诺，改为指向按档位合并的 GPU 指南；首页 Hero 无来源 "15-30% Potential FPS Gain" 统计改为 "27 In-depth Guides"；指南卡片 "Benchmark" 徽章改 "Comparison"（zh 实测→对比）。
+
+### 2026-12-11 全面整改（续）
+- P0-4 首页空壳交互：Hero 按钮 "Watch Optimization Guide"（无视频）改 "View Settings Guide" 并换滑杆图标；社区投稿表单由"复制剪贴板假装提交"改为真实 mailto 投稿（预填主题/正文发往 contact@poe2settings.com，附审核说明，按钮改 "Email My Config"）；删除 i18n desc-community 与静态 HTML 重复渲染的免责声明（保留一处）；移除无用 community-share-text 键。中英 i18n 同步，JS 语法校验通过。
+
+### 2026-12-11 全面整改（AdSense 拒审专项，站长批准全量执行）
+- 背景：站长转交新一轮整改任务书并批准全部执行（含 GPU 页合并方案 A）。核查结论：任务书绝大部分属实；空 img、9 个空链接两条不属实；GPU 页正文实测 440–731 词（任务书低估）；线上无 Cloudflare Analytics beacon。
+- P2 技术修复：全站 head 补 google-adsense-account meta（404 除外）；页脚统一加 Terms 链接（首页含 i18n footer-terms）；指南 All Guides 链接 /#guides 改 /guides/；guides/index canonical 改带尾斜杠与实际服务一致；语言切换补 -moz-appearance:none 防 Firefox 双箭头。
+
 ### 2026-12-10（二）AdSense 整改任务书无争议三项（T1 / T8 页脚 / T6）
 - 背景：站长转交第三方《poe2settings.com 整改任务书（AdSense 过审）》（检查日期 2026-12-10），经复核后先行执行其中无争议、不依赖站长补充信息的三项；删数字（T2）、精简指南（T3）、生成器核实（T4）等需站长拍板的项目未动，任何数字、表格、页面均未删除。
 - T1 清除"真实测试"类不实措辞：按任务书 grep 口径全站命中 27 处（首页正文与中英 i18n、guides/index、beginner-builds、best-endgame-settings、dx12-vs-vulkan、gtx-1660 / rx-7800xt / rx-7900xtx 三篇 GPU 指南），逐处替换——"Real benchmark data / our real benchmark data" 改为社区报告口径并注明非本站实测；"based on our timed zone-transition tests" 改为 "community reports suggest"（原 ~25% 数字按要求保留未动）；"battle-tested" 改 "community-sourced"；首页统计卡 "Patch Verified" 改为 "Reviewed for patch 1.0.0"；"validated on patch 0.5.5f" 改 "reviewed against patch 0.5.5f notes"；"League-start verified" legend 项及其 i18n 键整条删除；GPU 指南模板句 "These values are tested on..." 改 "Community-sourced settings for..."；其余 "tested on" 改中性说法。i18n zh 条目同步去除实测含义。验收：任务书 grep 在全部 *.html 中 0 命中，index.html 内嵌 JS 语法校验通过。

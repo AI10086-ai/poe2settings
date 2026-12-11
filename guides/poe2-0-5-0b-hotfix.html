@@ -4,6 +4,7 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PoE2 0.5.0b Hotfix — Full Patch Notes & Performance Analysis (May 2026)</title>
   <meta name="description" content="Complete PoE2 0.5.0b hotfix breakdown: crash fixes, boss VFX preloading, Martial Artist buffs, Waystone sustain changes, and remaining stutter issues after the patch." />
@@ -28,7 +29,7 @@
   <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
     <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
-      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/#guides" class="nav-link">All Guides</a></div>
+      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/guides/" class="nav-link">All Guides</a></div>
     </div>
   </nav>
 
@@ -41,10 +42,11 @@
       <p class="text-sm text-[#8B949E]/60 mb-8">May 31, 2026 · Covering 0.5.0b Hotfix 1 + Hotfix 2</p>
 
       <article class="glass-card p-6 md:p-10">
+        <div class="glass p-4 md:p-5 rounded-xl mb-8" style="border-left:3px solid #F59E0B;"><p class="text-sm" style="margin-bottom:0;"><strong>Archive note:</strong> This page covers the 0.5.0b hotfixes from May 2026 and is kept for historical reference. For current guidance, see our <a href="poe2-0-5-0-performance-guide">1.0.0 Performance Guide</a> and <a href="/guides/">all guides</a>.</p></div>
         <p>GGG shipped <strong>two hotfixes</strong> (0.5.0b) over the launch weekend, addressing the most critical crashes, progression blockers, and balance issues from the Return of the Ancients release. Here is the full breakdown of what changed, what got better, and what performance issues are <em>still</em> affecting players.</p>
 
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
-          <p class="text-sm" style="margin-bottom:0;"><strong>Need a working config right now?</strong> Use our <a href="/">PoE2 Config Generator</a>, or check our <a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> for 11 community-tested solutions.</p>
+          <p class="text-sm" style="margin-bottom:0;"><strong>Need a working config right now?</strong> Use our <a href="/">PoE2 Config Generator</a>, or check our <a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> for 11 community-sourced solutions.</p>
         </div>
 
         <h2>0.5.0b Overview</h2>
@@ -118,7 +120,7 @@
 
         <h2>Related Guides</h2>
         <ul>
-          <li><strong><a href="poe2-0-5-0-stuttering-fix">PoE2 0.5.0 Stuttering Fix Guide</a></strong> — 11 community-tested fixes including fix #11 for network-spike stutter</li>
+          <li><strong><a href="poe2-0-5-0-stuttering-fix">PoE2 0.5.0 Stuttering Fix Guide</a></strong> — 11 community-sourced fixes including fix #11 for network-spike stutter</li>
           <li><strong><a href="poe2-0-5-0-performance-guide">Ultimate 0.5.0 Performance Guide</a></strong> — Full settings deep-dive with benchmark data</li>
           <li><strong><a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan Benchmark</a></strong> — Which renderer performs best on your hardware</li>
         </ul>
@@ -128,7 +130,7 @@
     </div>
   </main>
 
-  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a></div></div></footer>
 </body>
 </html>

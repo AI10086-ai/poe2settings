@@ -4,27 +4,28 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (0.5.0)</title>
-  <meta name="description" content="Path of Exile 2 competitive graphics settings for max visibility — turn off bloom, disable post-processing, enable raw input, Vulkan renderer, low shadows, and 143 FPS target for hardcore racers and PvP." />
-  <meta name="keywords" content="PoE2, competitive settings, PvP, hardcore racing, max visibility, bloom off, raw input, Vulkan, low shadows, 143 FPS, 0.5.0" />
+  <title>PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (1.0.0)</title>
+  <meta name="description" content="Path of Exile 2 competitive graphics settings for max visibility — turn off bloom, disable post-processing, enable raw input, Vulkan renderer, low shadows, and a high-FPS target for hardcore racers and PvP." />
+  <meta name="keywords" content="PoE2, competitive settings, PvP, hardcore racing, max visibility, bloom off, raw input, Vulkan, low shadows, 1.0.0" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-competitive-settings" />
-  <meta property="og:title" content="PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (0.5.0)" />
-  <meta property="og:description" content="Max visibility PoE2 competitive settings for hardcore racing and PvP. Turn off bloom, disable post-processing, Vulkan, raw input, 143 FPS target. 0.5.0 update." />
+  <meta property="og:title" content="PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (1.0.0)" />
+  <meta property="og:description" content="Max visibility PoE2 competitive settings for hardcore racing and PvP. Turn off bloom, disable post-processing, Vulkan, raw input, high-FPS target. Updated for 1.0.0." />
   <meta property="og:type" content="article" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-competitive-settings" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <meta name="twitter:title" content="PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (0.5.0)" />
-  <meta name="twitter:description" content="Competitive PoE2 settings for hardcore racing and PvP. Max visibility, bloom off, Vulkan, 143 FPS target." />
+  <meta name="twitter:title" content="PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (1.0.0)" />
+  <meta name="twitter:description" content="Competitive PoE2 settings for hardcore racing and PvP. Max visibility, bloom off, Vulkan, high-FPS target." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (0.5.0)",
-    "description": "Complete competitive graphics settings guide for Path of Exile 2. Maximize visibility, reduce visual clutter, and optimize input latency for hardcore racing and PvP in 0.5.0.",
+    "headline": "PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (1.0.0)",
+    "description": "Complete competitive graphics settings guide for Path of Exile 2. Maximize visibility, reduce visual clutter, and optimize input latency for hardcore racing and PvP in 1.0.0.",
     "datePublished": "2026-06-02",
     "dateModified": "2026-06-02"
   }
@@ -61,8 +62,8 @@
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
       <div class="flex items-center gap-6">
         <a href="/" class="nav-link">Config Generator</a>
-        <a href="/guides/poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a>
-        <a href="/#guides" class="nav-link">All Guides</a>
+        <a href="/guides/poe2-0-5-0-performance-guide" class="nav-link">Performance Guide</a>
+        <a href="/guides/" class="nav-link">All Guides</a>
       </div>
     </div>
   </nav>
@@ -70,8 +71,8 @@
   <main class="pt-28 pb-20 px-4 md:px-8">
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F59E0B]/10 border border-[#F59E0B]/20 text-[#F59E0B] text-xs font-medium mb-4">Competitive &mdash; Hardcore Racing / PvP</div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (0.5.0)</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2026 &middot; Updated for 0.5.0 Return of the Ancients</p>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 Competitive Settings — Max Visibility for PvP &amp; Hardcore Racing (1.0.0)</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2026 &middot; Updated December 2026 for 1.0.0 Full Release</p>
 
       <article class="glass-card p-6 md:p-10">
 
@@ -98,7 +99,7 @@
           <li><strong>Raw Input: ON.</strong> Bypasses Windows mouse acceleration and cursor positioning. Critical for muscle-memory consistency. Enable in Settings > Input > Raw Input.</li>
           <li><strong>Mouse Polling Rate: 1000 Hz.</strong> Set your mouse to 1000 Hz polling in its configuration software. Set <code>mouse_polling_rate=1000</code> in production_Config.ini.</li>
           <li><strong>FPS Limit: 143.</strong> Capping 1 FPS below your monitor's refresh rate reduces frame-buffer induced input lag while keeping G-Sync or FreeSync in the variable refresh rate window.</li>
-          <li><strong>VSync: OFF.</strong> VSync adds at minimum 1 frame of input latency. Disable it. If you experience screen tearing at 143 FPS, enable G-Sync/FreeSync instead.</li>
+          <li><strong>VSync: OFF.</strong> VSync adds at minimum 1 frame of input latency. Disable it. If you experience screen tearing at high refresh rates, enable G-Sync/FreeSync instead.</li>
         </ul>
 
         <h2>Recommended Competitive production_Config.ini</h2>
@@ -140,10 +141,10 @@ raw_input=true</code></pre>
           <li><strong>Enable in-game sound effects compression</strong> if available — it reduces dynamic range so quiet cues (like a betrayal member appearing) are easier to hear over combat noise.</li>
         </ul>
 
-        <h2>Why Competitive Settings Matter More in 0.5.0</h2>
+        <h2>Why Competitive Settings Matter More in 1.0.0</h2>
         <p>The 0.5.0 update added new particle effects, area-of-effect indicators, and environmental polish to existing zones. While these improvements enhance the visual experience for casual play, they add clutter that competitive players need to strip away. The Runes of Aldur league mechanics in particular introduce bright ground runes that can easily be mistaken for dangerous ground effects. Our competitive preset ensures you always see the gameplay-relevant information clearly, without the visual noise.</p>
 
-        <p class="text-sm text-[#8B949E]/60 mt-8">For more performance tuning, see our <a href="poe2-0-5-0-performance-guide">0.5.0 Performance Guide</a> or generate a <a href="/">custom competitive config</a> for your GPU.</p>
+        <p class="text-sm text-[#8B949E]/60 mt-8">For more performance tuning, see our <a href="poe2-0-5-0-performance-guide">1.0.0 Performance Guide</a> or generate a <a href="/">custom competitive config</a> for your GPU.</p>
               <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">Performance figures throughout this guide are community-reported estimates, not controlled measurements by this site. Your results will vary with driver version, CPU and content.</p>
       </article>
     </div>
@@ -155,7 +156,7 @@ raw_input=true</code></pre>
       <div class="flex gap-4 text-xs">
         <a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a>
         <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
-        <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
+        <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a>
         <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
       </div>

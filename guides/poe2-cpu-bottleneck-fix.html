@@ -4,16 +4,17 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 CPU Bottleneck Fix Guide — 0.5.0 Return of the Ancients</title>
-  <meta name="description" content="Fix PoE2 CPU bottleneck in 0.5.0. engine_multithreading false for 6-core CPUs, disable C-States in BIOS, High Performance power plan, reduce sound channels, disable core isolation." />
-  <meta name="keywords" content="PoE2, CPU bottleneck, CPU fix, engine_multithreading, C-States, core isolation, 0.5.0, Path of Exile 2, performance, high CPU usage" />
+  <title>PoE2 CPU Bottleneck Fix Guide — 1.0.0 Full Release</title>
+  <meta name="description" content="Fix PoE2 CPU bottleneck in 1.0.0. engine_multithreading false for 6-core CPUs, disable C-States in BIOS, High Performance power plan, reduce sound channels, disable core isolation." />
+  <meta name="keywords" content="PoE2, CPU bottleneck, CPU fix, engine_multithreading, C-States, core isolation, 1.0.0, Path of Exile 2, performance, high CPU usage" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-cpu-bottleneck-fix" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="PoE2 CPU Bottleneck Fix Guide — 0.5.0 Return of the Ancients" />
-  <meta property="og:description" content="Community-tested fixes for PoE2 CPU bottlenecks in 0.5.0. engine_multithreading tuning, C-State disable, power plan, sound channel reduction, and core isolation." />
+  <meta property="og:title" content="PoE2 CPU Bottleneck Fix Guide — 1.0.0 Full Release" />
+  <meta property="og:description" content="Community-sourced fixes for PoE2 CPU bottlenecks in 1.0.0. engine_multithreading tuning, C-State disable, power plan, sound channel reduction, and core isolation." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-cpu-bottleneck-fix" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
@@ -21,16 +22,16 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <meta name="twitter:title" content="PoE2 CPU Bottleneck Fix — 0.5.0 Guide" />
-  <meta name="twitter:description" content="Fix PoE2 0.5.0 CPU bottlenecks: engine_multithreading, C-States, power plan, audio channels, and core isolation fixes." />
+  <meta name="twitter:title" content="PoE2 CPU Bottleneck Fix — 1.0.0 Guide" />
+  <meta name="twitter:description" content="Fix PoE2 1.0.0 CPU bottlenecks: engine_multithreading, C-States, power plan, audio channels, and core isolation fixes." />
 
   <!-- Article Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "PoE2 CPU Bottleneck Fix Guide — 0.5.0 Return of the Ancients",
-    "description": "Fix PoE2 CPU bottlenecks in 0.5.0. engine_multithreading tuning, C-States, power plan, sound reduction, and memory integrity tweaks.",
+    "headline": "PoE2 CPU Bottleneck Fix Guide — 1.0.0 Full Release",
+    "description": "Fix PoE2 CPU bottlenecks in 1.0.0. engine_multithreading tuning, C-States, power plan, sound reduction, and memory integrity tweaks.",
     "datePublished": "2026-06-02",
     "dateModified": "2026-06-02",
     "author": {
@@ -74,7 +75,7 @@
   <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
     <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">&#x29E3;</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
-      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/#guides" class="nav-link">All Guides</a></div>
+      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">Performance Guide</a><a href="/guides/" class="nav-link">All Guides</a></div>
     </div>
   </nav>
 
@@ -82,14 +83,14 @@
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F59E0B]/10 border border-[#F59E0B]/20 text-[#F59E0B] text-xs font-medium mb-4">
         <span class="w-1.5 h-1.5 rounded-full bg-[#F59E0B] animate-pulse"></span>
-        CPU Guide &mdash; Updated for 0.5.0
+        CPU Guide &mdash; Updated for 1.0.0
       </div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 CPU Bottleneck: How to Fix 100% CPU Usage in 0.5.0</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 &middot; Path of Exile 2 0.5.0 Return of the Ancients &middot; CPU Performance Optimization</p>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 CPU Bottleneck: How to Fix 100% CPU Usage in 1.0.0</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 &middot; Path of Exile 2 1.0.0 Full Release &middot; CPU Performance Optimization</p>
 
       <article class="glass-card p-6 md:p-10">
 
-        <p>Path of Exile 2 is famously CPU-heavy, and the 0.5.0 "Return of the Ancients" update makes it even more demanding on your processor. The Runes of Aldur league mechanic adds additional particle systems and on-kill effects that must be calculated by the CPU. In dense endgame content with Breach, Delirium, and Expedition, the CPU can become the primary bottleneck even on modern processors. This guide covers every CPU-side optimization available, from config file tweaks to BIOS settings.</p>
+        <p>Path of Exile 2 is famously CPU-heavy, and the 1.0.0 "Return of the Ancients" update makes it even more demanding on your processor. The Runes of Aldur league mechanic adds additional particle systems and on-kill effects that must be calculated by the CPU. In dense endgame content with Breach, Delirium, and Expedition, the CPU can become the primary bottleneck even on modern processors. This guide covers every CPU-side optimization available, from config file tweaks to BIOS settings.</p>
 
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
           <p class="text-sm" style="margin-bottom:0;"><strong>First check:</strong> Press F1 in-game to open the performance overlay. If your "Frame Time" graph is spiking but GPU usage is below 90%, you are CPU-bottlenecked. The fixes below target this exact scenario.</p>
@@ -157,14 +158,14 @@
 
         <hr class="border-white/5 my-8" />
 
-        <p class="text-sm text-[#8B949E]/60">CPU optimization is often the most overlooked aspect of PoE2 performance tuning. Apply these fixes in order, and check the F1 overlay to see which one makes the biggest difference on your specific CPU. For a complete system optimization, combine these with our <a href="poe2-0-5-0-performance-guide">Ultimate 0.5.0 Performance Guide</a> or use the <a href="/">PoE2 Config Generator</a> for automatic config file tuning.</p>
+        <p class="text-sm text-[#8B949E]/60">CPU optimization is often the most overlooked aspect of PoE2 performance tuning. Apply these fixes in order, and check the F1 overlay to see which one makes the biggest difference on your specific CPU. For a complete system optimization, combine these with our <a href="poe2-0-5-0-performance-guide">Ultimate 1.0.0 Performance Guide</a> or use the <a href="/">PoE2 Config Generator</a> for automatic config file tuning.</p>
 
               <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">Performance figures throughout this guide are community-reported estimates, not controlled measurements by this site. Your results will vary with driver version, CPU and content.</p>
       </article>
     </div>
   </main>
 
-  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com &mdash; Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com &mdash; Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a></div></div></footer>
 </body>
 </html>

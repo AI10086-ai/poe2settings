@@ -4,19 +4,20 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide</title>
-  <meta name="description" content="Learn to read PoE2's F1 performance overlay. Understand frame time graphs, CPU/GPU timing, network latency spikes, and diagnose stutter like a pro in 0.5.0." />
+  <meta name="description" content="Learn to read PoE2's F1 performance overlay. Understand frame time graphs, CPU/GPU timing, network latency spikes, and diagnose stutter like a pro in 1.0.0." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-performance-graph-guide" />
   <meta property="og:title" content="PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide" />
-  <meta property="og:description" content="Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency like a pro in 0.5.0." />
+  <meta property="og:description" content="Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency like a pro in 1.0.0." />
   <meta property="og:type" content="article" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-performance-graph-guide" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide","description":"Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency in 0.5.0.","datePublished":"2026-06-02","dateModified":"2026-06-02"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide","description":"Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency in 1.0.0.","datePublished":"2026-06-02","dateModified":"2026-06-02"}</script>
   <link rel="stylesheet" href="../assets/tailwind.css" />
   <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');:root{--bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6);}*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased;}.glass{background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px;}.glass-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px;}.nav-link{color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s;}.nav-link:hover{color:var(--text-primary);}::selection{background:rgba(16,185,129,.25);color:#fff;}::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--bg-primary);}::-webkit-scrollbar-thumb{background:#1E293B;border-radius:4px;}article h2{color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;}article p{color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem;}article ul{color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem;}article li{margin-bottom:.4rem;}article strong{color:var(--text-primary);}article a{color:var(--accent-blue);}article code{color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem;}</style>
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -26,13 +27,13 @@
   <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
     <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
-      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/#guides" class="nav-link">All Guides</a></div>
+      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">Performance Guide</a><a href="/guides/" class="nav-link">All Guides</a></div>
     </div>
   </nav>
   <main class="pt-28 pb-20 px-4 md:px-8">
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/20 text-[#10B981] text-xs font-medium mb-4">Diagnostics &mdash; Performance Graphs</div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 How to Read F1 Performance Graphs (0.5.0)</h1>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 How to Read F1 Performance Graphs (1.0.0)</h1>
       <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Diagnose stutter, frame drops, and latency like a pro</p>
       <article class="glass-card p-6 md:p-10">
         <p>Press <strong>F1</strong> in PoE2 to open the performance overlay. Most players glance at the FPS number and close it. But the overlay contains <strong>four critical graphs</strong> that tell you exactly what is causing your performance issues — and whether the fix is a graphics setting, a network change, or a hardware upgrade. Here is how to read each one.</p>
@@ -62,7 +63,7 @@
           <li><strong>Ping spikes above 100 ms:</strong> Gateway congestion. Switch to a different gateway in the launcher. The 0.5.0 launch saw 400K+ concurrent players — gateway switching helps.</li>
           <li><strong>High jitter (variance >20 ms):</strong> WiFi interference. Use Ethernet. If Ethernet isn't possible, use 5 GHz WiFi with dedicated router.</li>
           <li><strong>Packet loss >0%:</strong> Network congestion or ISP routing issues. Use the Network Throttling registry fix (see our <a href="poe2-windows-11-optimization">Windows 11 Guide</a>).</li>
-          <li><strong>Latency spikes when near monsters</strong> (FPS looks fine, character stutter-walks): This is the 0.5.0 network-spike bug. Switch to Lockstep mode in Settings → Gameplay → Networking. See our <a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> for full details.</li>
+          <li><strong>Latency spikes when near monsters</strong> (FPS looks fine, character stutter-walks): This is the 1.0.0 network-spike bug. Switch to Lockstep mode in Settings → Gameplay → Networking. See our <a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> for full details.</li>
         </ul>
         <h2>How to Benchmark Properly</h2>
         <ul>
@@ -71,11 +72,11 @@
           <li>Record <strong>both average FPS and 1% lows</strong> — 1% lows tell you about stutter, average tells you about throughput.</li>
           <li>Always benchmark with the <strong>same content</strong>. Comparing a Breach map to a Ritual map is meaningless.</li>
         </ul>
-        <p class="text-sm text-[#8B949E]/60 mt-8">For the complete settings guide to fix what you find in the graphs, see our <a href="poe2-0-5-0-performance-guide">Ultimate 0.5.0 Performance Guide</a>.</p>
+        <p class="text-sm text-[#8B949E]/60 mt-8">For the complete settings guide to fix what you find in the graphs, see our <a href="poe2-0-5-0-performance-guide">Ultimate 1.0.0 Performance Guide</a>.</p>
       </article>
     </div>
   </main>
-  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a></div></div></footer>
 </body>
 </html>

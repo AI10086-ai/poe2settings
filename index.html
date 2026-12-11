@@ -4,6 +4,7 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PoE2 Config Generator & Performance Guide | 1.0.0 Best FPS Settings (2026)</title>
   <meta name="description" content="Generate the ultimate Path of Exile 2 config for max FPS. PoE2 Config Generator — production_Config.ini tool for the 1.0.0 Full Release. Best settings for Nvidia/AMD/Steam Deck." />
@@ -298,6 +299,7 @@
       transition: color 0.2s, border-color 0.2s;
       appearance: none;
       -webkit-appearance: none;
+      -moz-appearance: none;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='%238B949E'%3E%3Cpath d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 8px center;
@@ -443,8 +445,8 @@
 
         <div class="flex flex-wrap gap-4">
           <a href="#settings" class="btn-neon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <span data-i18n="hero-btn-guide">Watch Optimization Guide</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+            <span data-i18n="hero-btn-guide">View Settings Guide</span>
           </a>
           <a href="#builds" class="btn-neon-outline">
             <span data-i18n="hero-btn-builds">Browse Starter Builds</span>
@@ -485,7 +487,7 @@
 
         <!-- Stats row -->
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 mt-16 pt-8 border-t border-white/5">
-          <div><div class="text-2xl md:text-3xl font-bold text-[#10B981]">15-30%</div><div class="text-sm text-[#8B949E] mt-1" data-i18n="stat-fps">Potential FPS Gain</div></div>
+          <div><div class="text-2xl md:text-3xl font-bold text-[#10B981]">27</div><div class="text-sm text-[#8B949E] mt-1" data-i18n="stat-fps">In-depth Guides</div></div>
           <div><div class="text-2xl md:text-3xl font-bold text-[#3B82F6]">7</div><div class="text-sm text-[#8B949E] mt-1" data-i18n="stat-settings">Optimized Settings</div></div>
           <div><div class="text-2xl md:text-3xl font-bold text-[#10B981]">6</div><div class="text-sm text-[#8B949E] mt-1" data-i18n="stat-builds">Starter Builds</div></div>
           <div><div class="text-2xl md:text-3xl font-bold text-[#3B82F6]">1.0.0</div><div class="text-sm text-[#8B949E] mt-1" data-i18n="stat-patch">Reviewed for patch 1.0.0</div></div>
@@ -585,7 +587,7 @@
         <p class="text-[#8B949E] mt-3 text-lg" data-i18n="desc-settings">
           End-game mapping in PoE2 places extreme pressure on both GPU and CPU. The wrong setting combination causes
           <strong class="text-white">stuttering</strong>, frame-time spikes, and sub-60 FPS dips in delirious T16 maps with
-          max-pack-size scarabs. These recommendations are reviewed against patch 0.5.5f notes and target smooth, consistent frame-pacing
+          max-pack-size scarabs. These recommendations are reviewed against the 1.0.0 patch notes and target smooth, consistent frame-pacing
           rather than peak FPS.
         </p>
       </div>
@@ -870,11 +872,11 @@
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mb-14">
         <span class="text-[#10B981] text-sm font-semibold tracking-widest uppercase" data-i18n="section-builds-label">06 — Build Database</span>
-        <h2 class="text-3xl md:text-4xl font-bold mt-3 text-glow" data-i18n="h2-builds">Path of Exile 2 Starter Builds (0.5.5f)</h2>
+        <h2 class="text-3xl md:text-4xl font-bold mt-3 text-glow" data-i18n="h2-builds">Path of Exile 2 Starter Builds (1.0.0)</h2>
         <p class="text-[#8B949E] mt-3 text-lg" data-i18n="desc-builds">
           Every league start demands a build that can reach maps without expensive gear, scale into
           <strong class="text-white">end-game</strong> bossing, and handle league mechanics efficiently.
-          These six builds are commonly played league starters in the community and remain our recommended starters for 0.5.5f, ranked by gear dependency, single-target throughput, and clear speed.
+          These six archetypes were commonly played league starters through 0.5.x and are re-checked against the 1.0.0 patch notes — treat them as proven starting points to adapt to the reworked passive tree, ranked by gear dependency, single-target throughput, and clear speed.
         </p>
       </div>
 
@@ -981,7 +983,7 @@
         <span class="flex items-center gap-2"><span data-i18n="legend-single-desc">● Single = Single-target boss dps rating</span></span>
         <span class="flex items-center gap-2"><span data-i18n="legend-clear-desc">● Clear = Map clear speed rating</span></span>
         <span class="flex items-center gap-2"><span data-i18n="legend-ratings">S+ = Exceptional, A = Strong, B = Average</span></span>
-        <span data-i18n="legend-version-note">Ratings reflect patch 0.5.x; they will be re-evaluated after the 1.0 passive tree and support gem rework.</span>
+        <span data-i18n="legend-version-note">Ratings carried over from 0.5.x and re-checked against the 1.0.0 patch notes; expect shifts as the 1.0 meta settles.</span>
       </div>
     </div>
   </section>
@@ -1074,7 +1076,7 @@
         <h2 class="text-3xl md:text-4xl font-bold mt-3 text-glow" data-i18n="h2-config">PoE2 Config Generator — One-Click Setup</h2>
         <p class="text-[#8B949E] mt-3 text-lg" data-i18n="desc-config">
           Select your hardware and preferences below to generate a custom <code class="text-[#10B981]">production_Config.ini</code>
-          for <strong class="text-white">0.5.5f Forbidden Rites</strong>. Place the output in
+          for <strong class="text-white">1.0.0 Full Release</strong>. Place the output in
           <code class="text-[#10B981]">Documents/My Games/Path of Exile 2/</code>.
         </p>
       </div>
@@ -1176,7 +1178,7 @@ ability_sfx_volume=70</code></pre>
         <h2 class="text-3xl md:text-4xl font-bold mt-3 text-glow" data-i18n="h2-guides">Comprehensive Performance & Optimization Guides</h2>
         <p class="text-[#8B949E] mt-3 text-lg" data-i18n="desc-guides">
           In-depth guides covering every aspect of Path of Exile 2 performance — from GPU-specific configs to deep-dives
-          into the engine's hidden settings. Updated for <strong class="text-white">0.5.5f Forbidden Rites</strong> (November 2026).
+          into the engine's hidden settings. Updated for <strong class="text-white">1.0.0 Full Release</strong> (December 2026).
         </p>
       </div>
 
@@ -1184,69 +1186,59 @@ ability_sfx_volume=70</code></pre>
         <!-- Card 1: 0.5.0 Guide -->
         <a href="guides/poe2-0-5-0-performance-guide" class="glass-card p-5 group cursor-pointer hover:border-[#10B981]/30" style="border:1px solid rgba(16,185,129,0.1);">
           <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#10B981]/10 text-[#10B981]">Featured</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#10B981] transition-colors" data-i18n="card-0-5-title">Ultimate 0.5.0 Performance Guide</h3>
-          <p class="text-xs text-[#8B949E]" data-i18n="card-0-5-desc">The definitive guide to max FPS in Return of the Ancients. Vulkan vs DX12, config secrets, and benchmark data.</p>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#10B981] transition-colors" data-i18n="card-0-5-title">Ultimate 1.0.0 Performance Guide</h3>
+          <p class="text-xs text-[#8B949E]" data-i18n="card-0-5-desc">The definitive guide to max FPS in the 1.0.0 full release. Vulkan vs DX12, config guidance, and community-reported figures.</p>
         </a>
         <!-- Card 2: Stuttering Fix -->
         <a href="guides/poe2-0-5-0-stuttering-fix" class="glass-card p-5 group cursor-pointer hover:border-[#EF4444]/30" style="border:1px solid rgba(239,68,68,0.1);">
           <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#EF4444]/10 text-[#EF4444]">Hotfix</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#EF4444] transition-colors">PoE2 0.5.0 Stuttering Fix — 11 Solutions</h3>
-          <p class="text-xs text-[#8B949E]" data-i18n="card-stutter-desc">Dynamic Culling, sound channels, shader cache, Reflex toggle, and community-tested fixes for network-spike stutter.</p>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#EF4444] transition-colors">PoE2 Stuttering Fix — 10 Solutions</h3>
+          <p class="text-xs text-[#8B949E]" data-i18n="card-stutter-desc">Dynamic Culling, sound channels, shader cache, Reflex toggle, and community-sourced fixes for network-spike stutter.</p>
         </a>
         <!-- Card 3: DX12 vs Vulkan -->
         <a href="guides/poe2-dx12-vs-vulkan" class="glass-card p-5 group cursor-pointer hover:border-[#3B82F6]/30" style="border:1px solid rgba(59,130,246,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]">Benchmark</span></div>
+          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]" data-i18n="card-badge-bench">Comparison</span></div>
           <h3 class="font-bold text-sm mb-1 group-hover:text-[#3B82F6] transition-colors">DX12 vs Vulkan — Which Is Better?</h3>
-          <p class="text-xs text-[#8B949E]" data-i18n="card-vulkan-desc">Community-reported figures: RTX 4090, 3070, 4060, RX 6800 XT and Steam Deck compared on both APIs in 0.5.0 (not measured by this site).</p>
+          <p class="text-xs text-[#8B949E]" data-i18n="card-vulkan-desc">Community-reported figures from 0.5.0-era runs: RTX 4090, 3070, 4060, RX 6800 XT and Steam Deck compared on both APIs (not measured by this site).</p>
         </a>
-        <!-- Card 4: RTX 4060 -->
-        <a href="guides/poe2-settings-rtx-4060" class="glass-card p-5 group cursor-pointer hover:border-[#3B82F6]/30" style="border:1px solid rgba(59,130,246,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]">GPU Guide</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#3B82F6] transition-colors">Best Settings for RTX 4060</h3>
-          <p class="text-xs text-[#8B949E]">144+ FPS at 1080p. DLSS 3, Reflex, and competitive config tweaks for 0.5.0.</p>
-        </a>
-        <!-- Card 5: RTX 3060 -->
-        <a href="guides/poe2-settings-rtx-3060" class="glass-card p-5 group cursor-pointer hover:border-[#3B82F6]/30" style="border:1px solid rgba(59,130,246,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]">GPU Guide</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#3B82F6] transition-colors">Best Settings for RTX 3060 12GB</h3>
-          <p class="text-xs text-[#8B949E]">12 GB VRAM advantage. 100+ FPS at 1080p with optimized streaming_cache_pool_size.</p>
-        </a>
-        <!-- Card 6: GTX 1060 -->
-        <a href="guides/poe2-settings-gtx-1060" class="glass-card p-5 group cursor-pointer hover:border-[#F59E0B]/30" style="border:1px solid rgba(245,158,11,0.1);">
+        <!-- GPU tier guides (merged 2026-12-11) -->
+        <a href="guides/poe2-settings-budget-gpu" class="glass-card p-5 group cursor-pointer hover:border-[#F59E0B]/30" style="border:1px solid rgba(245,158,11,0.1);">
           <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#F59E0B]/10 text-[#F59E0B]">Low-End</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#F59E0B] transition-colors">PoE2 on GTX 1060 — Still Viable?</h3>
-          <p class="text-xs text-[#8B949E]">Squeeze every FPS from the legendary 1060. Low-end tweaks for stable 60 FPS mapping.</p>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#F59E0B] transition-colors">Budget GPUs — GTX 1060, GTX 1660 & RTX 3050</h3>
+          <p class="text-xs text-[#8B949E]">4–6 GB VRAM settings, texture budgets, and stutter troubleshooting for older cards.</p>
         </a>
-        <!-- Card 7: Steam Deck -->
-        <a href="guides/poe2-steam-deck-settings" class="glass-card p-5 group cursor-pointer hover:border-[#10B981]/30" style="border:1px solid rgba(16,185,129,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#10B981]/10 text-[#10B981]">Handheld</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#10B981] transition-colors">Steam Deck & ROG Ally Settings</h3>
-          <p class="text-xs text-[#8B949E]">45-60 FPS on handheld PCs. Vulkan tuning, TDP tips, and aggressive cache pool for 800p.</p>
+        <a href="guides/poe2-settings-mainstream-gpu" class="glass-card p-5 group cursor-pointer hover:border-[#3B82F6]/30" style="border:1px solid rgba(59,130,246,0.1);">
+          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]">GPU Guide</span></div>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#3B82F6] transition-colors">Mainstream 8 GB GPUs — RTX 3070, RTX 4060 & RX 7600</h3>
+          <p class="text-xs text-[#8B949E]">1080p/1440p settings within an 8 GB VRAM budget, DLSS vs FSR guidance.</p>
         </a>
-        <!-- Card 8: RX 6800 XT -->
-        <a href="guides/poe2-settings-rx-6800-xt" class="glass-card p-5 group cursor-pointer hover:border-[#8B5CF6]/30" style="border:1px solid rgba(139,92,246,0.1);">
+        <a href="guides/poe2-settings-high-end-gpu" class="glass-card p-5 group cursor-pointer hover:border-[#3B82F6]/30" style="border:1px solid rgba(59,130,246,0.1);">
+          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#3B82F6]/10 text-[#3B82F6]">GPU Guide</span></div>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#3B82F6] transition-colors">High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090</h3>
+          <p class="text-xs text-[#8B949E]">12 GB+ VRAM high-quality settings, 1440p/4K upscaling, and endgame stability.</p>
+        </a>
+        <a href="guides/poe2-settings-amd-radeon" class="glass-card p-5 group cursor-pointer hover:border-[#8B5CF6]/30" style="border:1px solid rgba(139,92,246,0.1);">
           <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#8B5CF6]/10 text-[#8B5CF6]">AMD Guide</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#8B5CF6] transition-colors">RX 6800 XT — 1440p Settings</h3>
-          <p class="text-xs text-[#8B949E]">AMD's value king for 1440p. 120+ FPS with 16 GB VRAM config for endgame mapping.</p>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#8B5CF6] transition-colors">AMD Radeon — RX 6800 XT, 7800 XT & 7900 XTX</h3>
+          <p class="text-xs text-[#8B949E]">FSR, driver settings, and Vulkan guidance for Radeon cards.</p>
+        </a>
+        <a href="guides/poe2-settings-steam-deck-mac" class="glass-card p-5 group cursor-pointer hover:border-[#10B981]/30" style="border:1px solid rgba(16,185,129,0.1);">
+          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#10B981]/10 text-[#10B981]">Handheld & Mac</span></div>
+          <h3 class="font-bold text-sm mb-1 group-hover:text-[#10B981] transition-colors">Steam Deck & Mac Settings</h3>
+          <p class="text-xs text-[#8B949E]">Unified memory, thermal limits, and handheld settings for Deck and Apple silicon.</p>
         </a>
         <!-- Card 9: 0.5.0b Hotfix -->
         <a href="guides/poe2-0-5-0b-hotfix" class="glass-card p-5 group cursor-pointer hover:border-[#8B5CF6]/30" style="border:1px solid rgba(139,92,246,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#8B5CF6]/10 text-[#8B5CF6]">Patch Analysis</span></div>
+          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#F59E0B]/10 text-[#F59E0B]">Archive</span></div>
           <h3 class="font-bold text-sm mb-1 group-hover:text-[#8B5CF6] transition-colors">0.5.0b Hotfix — Full Analysis</h3>
           <p class="text-xs text-[#8B949E]">Crash fixes, boss VFX preloading, Martial Artist buffs, and what's still broken after 0.5.0b.</p>
-        </a>
-        <!-- Card 10: Mac -->
-        <a href="guides/poe2-mac-settings" class="glass-card p-5 group cursor-pointer hover:border-[#8B5CF6]/30" style="border:1px solid rgba(139,92,246,0.1);">
-          <div class="flex items-center gap-2 mb-2"><span class="text-xs px-2 py-0.5 rounded-full bg-[#8B5CF6]/10 text-[#8B5CF6]">Mac</span></div>
-          <h3 class="font-bold text-sm mb-1 group-hover:text-[#8B5CF6] transition-colors">Best PoE2 Settings for Mac</h3>
-          <p class="text-xs text-[#8B949E]">M1 Pro / M2 / M3 / M4 settings for the 1.0 launch. Unified memory and thermal guidance.</p>
         </a>
       </div>
 
       <!-- View All -->
       <div class="text-center mt-10">
         <a href="guides/" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 text-[#E6EDF3] border border-white/10 hover:bg-white/10 transition-all text-sm font-medium" data-i18n="guides-view-all">
-          Browse All 38 Guides
+          Browse All 27 Guides
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
@@ -1260,7 +1252,7 @@ ability_sfx_volume=70</code></pre>
         <span class="text-[#3B82F6] text-sm font-semibold tracking-widest uppercase" data-i18n="section-community-label">10 — Community Configs</span>
         <h2 class="text-3xl md:text-4xl font-bold mt-3 text-glow-blue" data-i18n="h2-community">Share Your Setup & See What Others Use</h2>
         <p class="text-[#8B949E] mt-3 text-lg" data-i18n="desc-community">
-          See what hardware real players are using and what FPS they're getting in PoE2 0.5.5f.
+          See what hardware real players are using and what FPS they're getting in PoE2 1.0.0.
           Share your own config to help the community optimize.
         </p>
         <p class="text-xs text-[#8B949E]/60 mt-2">The cards below are illustrative examples of community-style submissions, not verified benchmark results.</p>
@@ -1337,10 +1329,11 @@ ability_sfx_volume=70</code></pre>
         <div class="flex items-center gap-3">
           <button onclick="submitCommunityConfig()" class="px-5 py-2.5 rounded-lg bg-[#3B82F6]/10 text-[#3B82F6] border border-[#3B82F6]/20 hover:bg-[#3B82F6]/20 transition-colors text-sm font-medium flex items-center gap-2">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-            <span data-i18n="community-submit">Share My Config</span>
+            <span data-i18n="community-submit">Email My Config</span>
           </button>
           <span id="community-status" class="text-xs text-[#8B949E]"></span>
         </div>
+        <p class="text-xs text-[#8B949E]/70 mt-4" data-i18n="community-form-note">Submissions are sent by email to contact@poe2settings.com and reviewed before anything is featured on this page. No account or sign-up needed.</p>
       </div>
     </div>
   </section>
@@ -1363,6 +1356,7 @@ ability_sfx_volume=70</code></pre>
           <a href="guides/" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-guides">Guides</a>
           <a href="privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-privacy">Privacy Policy</a>
           <a href="disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-disclaimer">Disclaimer</a>
+          <a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-terms">Terms</a>
           <a href="about" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-about">About</a>
           <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors" data-i18n="footer-contact">Contact</a>
         </div>
@@ -1389,11 +1383,11 @@ ability_sfx_volume=70</code></pre>
       'hero-title-line2':   { en: 'Config Generator & 1.0.0 Guide', zh: '配置生成器 & 1.0.0 指南' },
       'hero-patch-note':    { en: '1.0 Full Release on December 11 — pre-download opens Dec 11, 15:00 Beijing', zh: '1.0 正式版 12 月 11 日发布 — 预下载 12 月 11 日 15:00（北京时间）开启' },
       'hero-desc':          { en: "Path of Exile 2 is not just a sequel — it is the next-generation pinnacle of ARPGs, rebuilt from the ground up on a new engine. With dynamic lighting, physics-driven destruction, and massive multiplayer encounters, squeezing every frame out of your system is the difference between dominating the Atlas and watching a death recap. This guide delivers community-sourced optimizations, <strong class=\"text-white\">min-maxing</strong> strategies for your GPU, and curated starter builds so you hit maps at full <strong class=\"text-white\">throughput</strong> from day one.", zh: '《流放之路 2》不仅仅是一部续作——它是下一代 ARPG 的巅峰之作，基于全新引擎从零构建。动态光照、物理破坏和大规模多人战斗让每一帧都至关重要。本指南提供来自社区的优化方案、针对 GPU 的<strong class="text-white">极限压榨</strong>策略以及精选的开荒 build，让你从第一天起就以满<strong class="text-white">吞吐量</strong>刷图。' },
-      'hero-btn-guide':     { en: 'Watch Optimization Guide', zh: '观看优化指南' },
+      'hero-btn-guide':     { en: 'View Settings Guide', zh: '查看优化设置' },
       'hero-btn-builds':    { en: 'Browse Starter Builds', zh: '查看开荒BD' },
 
       /* ── Stats ── */
-      'stat-fps':           { en: 'Potential FPS Gain', zh: '潜在帧数提升' },
+      'stat-fps':           { en: 'In-depth Guides', zh: '深度指南' },
       'stat-settings':      { en: 'Optimized Settings', zh: '优化选项数' },
       'stat-builds':        { en: 'Starter Builds', zh: '开荒BD数量' },
       'stat-patch':         { en: 'Reviewed for patch 1.0.0', zh: '已按 1.0.0 核对' },
@@ -1417,7 +1411,7 @@ ability_sfx_volume=70</code></pre>
       /* ── Performance Tuning ── */
       'section-perf-label': { en: '02 — Performance Tuning', zh: '02 — 性能调优' },
       'h2-settings':        { en: 'Best Video Settings for End-game Stability', zh: '后期稳定性的最佳画面设置' },
-      'desc-settings':      { en: 'End-game mapping in PoE2 places extreme pressure on both GPU and CPU. The wrong setting combination causes <strong class="text-white">stuttering</strong>, frame-time spikes, and sub-60 FPS dips in delirious T16 maps with max-pack-size scarabs. These recommendations are reviewed against patch 0.5.5f notes and target smooth, consistent frame-pacing rather than peak FPS.', zh: 'PoE2 的后期刷图对 GPU 和 CPU 都造成极大压力。错误设置的组合会导致<strong class="text-white">卡顿</strong>、帧时间尖刺以及在满包大小的堕落 T16 地图中掉到 60 FPS 以下。以下建议已对照 0.5.5f 补丁说明核对，目标是流畅一致的帧节奏，而非峰值 FPS。' },
+      'desc-settings':      { en: 'End-game mapping in PoE2 places extreme pressure on both GPU and CPU. The wrong setting combination causes <strong class="text-white">stuttering</strong>, frame-time spikes, and sub-60 FPS dips in delirious T16 maps with max-pack-size scarabs. These recommendations are reviewed against the 1.0.0 patch notes and target smooth, consistent frame-pacing rather than peak FPS.', zh: 'PoE2 的后期刷图对 GPU 和 CPU 都造成极大压力。错误设置的组合会导致<strong class="text-white">卡顿</strong>、帧时间尖刺以及在满包大小的堕落 T16 地图中掉到 60 FPS 以下。以下建议已对照 1.0.0 补丁说明核对，目标是流畅一致的帧节奏，而非峰值 FPS。' },
       'gi-title':           { en: 'Global Illumination', zh: '全局光照 (GI)' },
       'gi-desc':            { en: "PoE2 uses a real-time SDF-based global illumination system that dynamically bounces light off geometry. While visually stunning — especially in the Vaal-themed biomes and Zarokh's citadel — it is the single most expensive render pass in the engine. At \"Ultra\" setting in densely occluded indoor zones, it is the first setting worth lowering. <strong class=\"text-white\">Set Global Illumination to Low</strong> for mapping and bossing. The perceptual difference is minimal during gameplay, but you free up meaningful frame budget. If you must keep it on, use \"Medium\" — dynamic cubemap fallback kicks in during high-density combat scenarios, reducing the SDF tracing resolution automatically. Avoid \"Ultra\" entirely for competitive play; it is designed for screenshot-mode and hideout showcase.", zh: 'PoE2 使用基于 SDF（有符号距离场）的实时全局光照系统，动态地将光线从几何体上反弹。虽然视觉效果令人惊叹——尤其是在 Vaal 主题生物群落和 Zarokh 的要塞中——但它是引擎中最昂贵的渲染通道。在"极致"设置下，在密集室内区域的"极致"设置下，它是最先值得下调的选项。<strong class="text-white">将全局光照设为"低"</strong>来刷图和打 Boss。游戏过程中视觉差异很小，但能释放可观的帧预算。如果一定要开启，使用"中"——在高密度战斗场景中会自动切换到动态立方体贴图回退，降低 SDF 追踪分辨率。竞技玩法请完全避免"极致"；它是为截屏模式和藏身处展示设计的。' },
       'ts-title':           { en: 'Texture Streaming', zh: '纹理串流' },
@@ -1508,8 +1502,8 @@ ability_sfx_volume=70</code></pre>
 
       /* ── Builds ── */
       'section-builds-label': { en: '06 — Build Database', zh: '06 — Build 数据库' },
-      'h2-builds':          { en: 'Path of Exile 2 Starter Builds (0.5.5f)', zh: '流放之路 2 开荒 Build (0.5.5f)' },
-      'desc-builds':        { en: 'Every league start demands a build that can reach maps without expensive gear, scale into <strong class="text-white">end-game</strong> bossing, and handle league mechanics efficiently. These six builds are commonly played league starters in the community and remain our recommended starters for 0.5.5f, ranked by gear dependency, single-target throughput, and clear speed.', zh: '每个赛季开荒都需要一个无需昂贵装备就能刷图、能过渡到<strong class="text-white">后期</strong>打 Boss 并高效处理赛季机制的 Build。这六个开荒 Build 是社区在 0.5.x 版本的热门开荒选择，仍是我们在 0.5.5f 赛季推荐的开荒选择，按装备依赖度、单目标吞吐量和清图速度进行评级。' },
+      'h2-builds':          { en: 'Path of Exile 2 Starter Builds (1.0.0)', zh: '流放之路 2 开荒 Build (1.0.0)' },
+      'desc-builds':        { en: 'Every league start demands a build that can reach maps without expensive gear, scale into <strong class="text-white">end-game</strong> bossing, and handle league mechanics efficiently. These six archetypes were commonly played league starters through 0.5.x and are re-checked against the 1.0.0 patch notes — treat them as proven starting points to adapt to the reworked passive tree, ranked by gear dependency, single-target throughput, and clear speed.', zh: '每个赛季开荒都需要一个无需昂贵装备就能刷图、能过渡到<strong class="text-white">后期</strong>打 Boss 并高效处理赛季机制的 Build。这六个 Build 原型是 0.5.x 期间社区热门的开荒选择，已对照 1.0.0 补丁说明复核——请把它们当作需要适配新被动树的成熟起点，按装备依赖度、单目标吞吐量和清图速度进行评级。' },
       'build-1-class':      { en: 'Sorceress', zh: '女巫' },
       'build-2-class':      { en: 'Ranger', zh: '游侠' },
       'build-3-class':      { en: 'Witch', zh: '死灵法师' },
@@ -1530,7 +1524,7 @@ ability_sfx_volume=70</code></pre>
       'legend-single-desc': { en: '● Single = Single-target boss dps rating', zh: '● 单体 = 单目标 Boss DPS 评级' },
       'legend-clear-desc':  { en: '● Clear = Map clear speed rating', zh: '● 清图 = 地图清图速度评级' },
       'legend-ratings':     { en: 'S+ = Exceptional, A = Strong, B = Average', zh: 'S+ = 卓越, A = 强力, B = 一般' },
-      'legend-version-note': { en: 'Ratings reflect patch 0.5.x; they will be re-evaluated after the 1.0 passive tree and support gem rework.', zh: '评级基于 0.5.x 版本，1.0 被动树与辅助宝石重做后将重新评估。' },
+      'legend-version-note': { en: 'Ratings carried over from 0.5.x and re-checked against the 1.0.0 patch notes; expect shifts as the 1.0 meta settles.', zh: '评级沿用 0.5.x 并已对照 1.0.0 补丁说明复核；1.0 环境稳定后可能调整。' },
 
       /* ── Input Lag ── */
       'section-lag-label':  { en: '07 — System Tweaks', zh: '07 — 系统优化' },
@@ -1555,7 +1549,7 @@ ability_sfx_volume=70</code></pre>
       /* ── Config ── */
       'section-config-label': { en: '08 — Config File', zh: '08 — 配置文件' },
       'h2-config':            { en: 'production_Config.ini — One-Click Setup', zh: 'production_Config.ini — 一键设置' },
-      'desc-config':          { en: 'Select your hardware and preferences below to generate a custom <code class="text-[#10B981]">production_Config.ini</code> for <strong class="text-white">0.5.5f Forbidden Rites</strong>. Place the output in <code class="text-[#10B981]">Documents/My Games/Path of Exile 2/</code>.', zh: '在下方选择你的硬件和偏好，生成适用于 <strong class="text-white">0.5.5f Forbidden Rites</strong> 的自定义 <code class="text-[#10B981]">production_Config.ini</code>。将结果放到 <code class="text-[#10B981]">Documents/My Games/Path of Exile 2/</code> 下。' },
+      'desc-config':          { en: 'Select your hardware and preferences below to generate a custom <code class="text-[#10B981]">production_Config.ini</code> for <strong class="text-white">1.0.0 Full Release</strong>. Place the output in <code class="text-[#10B981]">Documents/My Games/Path of Exile 2/</code>.', zh: '在下方选择你的硬件和偏好，生成适用于 <strong class="text-white">1.0.0 正式版</strong> 的自定义 <code class="text-[#10B981]">production_Config.ini</code>。将结果放到 <code class="text-[#10B981]">Documents/My Games/Path of Exile 2/</code> 下。' },
       'config-copy-btn':      { en: 'Copy to Clipboard', zh: '复制到剪贴板' },
       'config-copied':        { en: 'Copied!', zh: '已复制！' },
       'config-share-btn':     { en: 'Share My Config', zh: '分享我的配置' },
@@ -1581,23 +1575,22 @@ ability_sfx_volume=70</code></pre>
       /* ── Guides Card Grid ── */
       'section-guides-label': { en: '09 — Optimization Guides', zh: '09 — 优化指南' },
       'h2-guides':            { en: 'Comprehensive Performance & Optimization Guides', zh: '全面性能与优化指南' },
-      'desc-guides':          { en: 'In-depth guides covering every aspect of Path of Exile 2 performance — from GPU-specific configs to deep-dives into the engine\'s hidden settings. Updated for <strong class="text-white">0.5.5f Forbidden Rites</strong> (November 2026).', zh: '深度指南涵盖 Path of Exile 2 性能优化的方方面面——从特定显卡配置到引擎隐藏设置的深度解析。已更新至 <strong class="text-white">0.5.5f Forbidden Rites</strong>（2026 年 11 月）。' },
-      'card-0-5-title':       { en: 'Ultimate 0.5.0 Performance Guide', zh: '终极 0.5.0 性能指南' },
-      'card-0-5-desc':        { en: 'The definitive guide to max FPS in Return of the Ancients. Vulkan vs DX12, config secrets, and benchmark data.', zh: 'Return of the Ancients 最高 FPS 的权威指南。Vulkan vs DX12、配置秘密和实测数据。' },
+      'desc-guides':          { en: 'In-depth guides covering every aspect of Path of Exile 2 performance — from GPU-specific configs to deep-dives into the engine\'s hidden settings. Updated for <strong class="text-white">1.0.0 Full Release</strong> (December 2026).', zh: '深度指南涵盖 Path of Exile 2 性能优化的方方面面——从特定显卡配置到引擎隐藏设置的深度解析。已更新至 <strong class="text-white">1.0.0 正式版</strong>（2026 年 12 月）。' },
+      'card-0-5-title':       { en: 'Ultimate 1.0.0 Performance Guide', zh: '终极 1.0.0 性能指南' },
+      'card-0-5-desc':        { en: 'The definitive guide to max FPS in the 1.0.0 full release. Vulkan vs DX12, config guidance, and community-reported figures.', zh: '1.0.0 正式版最高 FPS 的权威指南。Vulkan vs DX12、配置指导和社区报告数据。' },
       'card-badge-gpu':       { en: 'GPU Guide', zh: '显卡指南' },
       'card-badge-low':       { en: 'Low-End Guide', zh: '低配指南' },
       'card-badge-amd':       { en: 'AMD Guide', zh: 'AMD 指南' },
-      'card-4060-desc':       { en: 'Nvidia\'s most popular 40-series GPU. Get 144+ FPS at 1080p with these config tweaks for 0.5.0.', zh: 'Nvidia 最受欢迎的 40 系显卡。通过这些 0.5.0 配置微调在 1080p 下达到 144+ FPS。' },
       'card-1060-desc':       { en: 'Squeeze every last FPS from the legendary 1060. Low-end tweaks that make 60 FPS playable.', zh: '从传奇 1060 中榨取每一帧。让 60 FPS 可玩的低配优化技巧。' },
       'card-6800-desc':       { en: 'AMD\'s value king for 1440p gaming. Optimal config for smooth end-game mapping at native res.', zh: 'AMD 1440p 游戏的性价比之王。原生分辨率下流畅后期刷图的最佳配置。' },
       'card-badge-handheld':  { en: 'Handheld', zh: '掌机' },
-      'card-badge-bench':     { en: 'Benchmark', zh: '实测' },
+      'card-badge-bench':     { en: 'Comparison', zh: '对比' },
       'card-deck-desc':       { en: 'Stable 45-60 FPS on handheld PCs. Vulkan tuning, TDP tips, and aggressive cache pool for 800p.', zh: '掌机稳定 45-60 帧。Vulkan 调优、TDP 技巧和 800p 极限缓存池设置。' },
-      'card-vulkan-desc':     { en: 'Community-reported figures: RTX 4090, 3070, 4060, RX 6800 XT and Steam Deck compared on both APIs in 0.5.0 (not measured by this site).', zh: '社区报告数据：RTX 4090/3070/4060、RX 6800 XT 和 Steam Deck 在 0.5.0 的双 API 对比（非本站实测）。' },
-      'card-stutter-desc':    { en: 'Launch day hotfix guide. Dynamic Culling, sound channels, shader cache, Reflex toggle, and more community-tested fixes.', zh: '开服日热修复指南。Dynamic Culling、音频通道、着色器缓存、Reflex 开关等社区验证的修复方案。' },
+      'card-vulkan-desc':     { en: 'Community-reported figures from 0.5.0-era runs: RTX 4090, 3070, 4060, RX 6800 XT and Steam Deck compared on both APIs (not measured by this site).', zh: '社区报告数据（0.5.0 时期）：RTX 4090/3070/4060、RX 6800 XT 和 Steam Deck 双 API 对比（非本站实测）。' },
+      'card-stutter-desc':    { en: 'Launch day hotfix guide. Dynamic Culling, sound channels, shader cache, Reflex toggle, and more community-sourced fixes.', zh: '开服日热修复指南。Dynamic Culling、音频通道、着色器缓存、Reflex 开关等社区来源的修复方案。' },
       'card-badge-patch':     { en: 'Patch Analysis', zh: '补丁分析' },
       'card-050b-desc':       { en: 'Crash fixes, boss VFX preloading, Martial Artist buffs, and what\'s still broken. Updated May 31.', zh: '崩溃修复、Boss VFX 预加载、武僧增强，以及仍未解决的问题。5月31日更新。' },
-      'guides-view-all':      { en: 'Browse All 38 Guides', zh: '浏览全部 35 篇指南' },
+      'guides-view-all':      { en: 'Browse All 27 Guides', zh: '浏览全部 27 篇指南' },
       'card-read':            { en: 'Read guide', zh: '阅读指南' },
 
       /* ── Search ── */
@@ -1608,21 +1601,22 @@ ability_sfx_volume=70</code></pre>
       /* ── Community ── */
       'section-community-label': { en: '10 — Community Configs', zh: '10 — 社区配置' },
       'h2-community':            { en: "Share Your Setup & See What Others Use", zh: '分享你的配置，看看别人怎么配' },
-      'desc-community':          { en: 'See what hardware real players are using and what FPS they\'re getting in PoE2 0.5.5f. Share your own config to help the community optimize. The cards below are illustrative examples, not verified benchmark results.', zh: '看看其他玩家在 PoE2 0.5.5f 中使用什么硬件和帧数。分享你的配置来帮助社区优化。下方卡片为示意示例，并非经过验证的跑分结果。' },
+      'desc-community':          { en: 'See what hardware real players are using and what FPS they\'re getting in PoE2 1.0.0. Share your own config to help the community optimize.', zh: '看看其他玩家在 PoE2 1.0.0 中使用什么硬件和帧数。分享你的配置来帮助社区优化。' },
       'community-form-title':    { en: 'Submit Your Config', zh: '提交你的配置' },
       'community-gpu':           { en: 'GPU', zh: '显卡' },
       'community-cpu':           { en: 'CPU', zh: '处理器' },
       'community-fps':           { en: 'Avg FPS', zh: '平均帧数' },
       'community-preset':        { en: 'Preset', zh: '预设' },
       'community-notes':         { en: 'Notes (optional)', zh: '备注（可选）' },
-      'community-submit':        { en: 'Share My Config', zh: '分享我的配置' },
-      'community-share-text':    { en: 'My PoE2 0.5.5f setup: GPU: {gpu} | CPU: {cpu} | FPS: {fps} | Preset: {preset} | {notes} — Create yours at poe2settings.com', zh: '我的 PoE2 0.5.5f 配置：显卡：{gpu}｜处理器：{cpu}｜帧数：{fps}｜预设：{preset}｜{notes}——在 poe2settings.com 生成你的配置' },
+      'community-submit':        { en: 'Email My Config', zh: '通过邮件提交配置' },
+      'community-form-note':  { en: 'Submissions are sent by email to contact@poe2settings.com and reviewed before anything is featured on this page. No account or sign-up needed.', zh: '投稿通过邮件发送至 contact@poe2settings.com，审核后才会展示在本页。无需注册账号。' },
 
       /* ── Footer ── */
       'footer-desc':        { en: 'Unofficial fan guide for Path of Exile 2. All game content and trademarks are property of Grinding Gear Games. This guide is provided for informational purposes only.', zh: '《流放之路 2》非官方粉丝指南。所有游戏内容和商标归 Grinding Gear Games 所有。本指南仅供信息参考。' },
       'footer-guides':      { en: 'Guides', zh: '指南' },
       'footer-privacy':     { en: 'Privacy Policy', zh: '隐私政策' },
       'footer-disclaimer':  { en: 'Disclaimer', zh: '免责声明' },
+      'footer-terms':       { en: 'Terms', zh: '服务条款' },
       'footer-about':       { en: 'About', zh: '关于我们' },
       'footer-contact':     { en: 'Contact', zh: '联系我们' },
       'footer-copyright':   { en: '© 2026 PoE2Settings.com', zh: '© 2026 PoE2Settings.com' },
@@ -1850,24 +1844,24 @@ ability_sfx_volume=${isLowEnd ? '50' : '70'}`;
     /* ═════════ GPU SEARCH ═════════ */
 
     const GPU_GUIDES = {
-      'rtx 4090': 'guides/poe2-settings-rtx-4090',
-      'rtx 4080': 'guides/poe2-settings-rtx-4080',
-      'rtx 4070': 'guides/poe2-settings-rtx-4070',
-      'rtx 4060': 'guides/poe2-settings-rtx-4060',
-      'rtx 3080': 'guides/poe2-settings-rtx-3080',
-      'rtx 3070': 'guides/poe2-settings-rtx-3070',
-      'rtx 3060': 'guides/poe2-settings-rtx-3060',
-      'rtx 3050': 'guides/poe2-settings-rtx-3050',
-      'gtx 1660': 'guides/poe2-settings-gtx-1660',
-      'gtx 1060': 'guides/poe2-settings-gtx-1060',
-      'rx 7900 xtx': 'guides/poe2-settings-rx-7900xtx',
-      'rx 7800 xt': 'guides/poe2-settings-rx-7800xt',
-      'rx 7600': 'guides/poe2-settings-rx-7600',
-      'rx 6800 xt': 'guides/poe2-settings-rx-6800-xt',
-      'rx 6800': 'guides/poe2-settings-rx-6800-xt',
-      'steam deck': 'guides/poe2-steam-deck-settings',
-      'rog ally': 'guides/poe2-steam-deck-settings',
-      'ally': 'guides/poe2-steam-deck-settings',
+      'rtx 4090': 'guides/poe2-settings-high-end-gpu',
+      'rtx 4080': 'guides/poe2-settings-high-end-gpu',
+      'rtx 4070': 'guides/poe2-settings-high-end-gpu',
+      'rtx 4060': 'guides/poe2-settings-mainstream-gpu',
+      'rtx 3080': 'guides/poe2-settings-high-end-gpu',
+      'rtx 3070': 'guides/poe2-settings-mainstream-gpu',
+      'rtx 3060': 'guides/poe2-settings-high-end-gpu',
+      'rtx 3050': 'guides/poe2-settings-budget-gpu',
+      'gtx 1660': 'guides/poe2-settings-budget-gpu',
+      'gtx 1060': 'guides/poe2-settings-budget-gpu',
+      'rx 7900 xtx': 'guides/poe2-settings-amd-radeon',
+      'rx 7800 xt': 'guides/poe2-settings-amd-radeon',
+      'rx 7600': 'guides/poe2-settings-mainstream-gpu',
+      'rx 6800 xt': 'guides/poe2-settings-amd-radeon',
+      'rx 6800': 'guides/poe2-settings-amd-radeon',
+      'steam deck': 'guides/poe2-settings-steam-deck-mac',
+      'rog ally': 'guides/poe2-settings-steam-deck-mac',
+      'ally': 'guides/poe2-settings-steam-deck-mac',
       'vulkan': 'guides/poe2-dx12-vs-vulkan',
       'dx12': 'guides/poe2-dx12-vs-vulkan',
       'directx': 'guides/poe2-dx12-vs-vulkan',
@@ -1931,19 +1925,10 @@ ability_sfx_volume=${isLowEnd ? '50' : '70'}`;
         document.getElementById('community-status').textContent = 'Please fill in GPU, CPU and FPS.';
         return;
       }
-      const tmpl = translations['community-share-text'];
-      const lang = currentLang || 'en';
-      const text = (tmpl ? tmpl[lang] : 'My PoE2 0.5.5f setup: GPU: {gpu} | CPU: {cpu} | FPS: {fps} | Preset: {preset} | {notes} — Create yours at poe2settings.com')
-        .replace('{gpu}', gpu).replace('{cpu}', cpu).replace('{fps}', fps).replace('{preset}', preset).replace('{notes}', notes || 'No notes');
-      navigator.clipboard.writeText(text).then(() => {
-        document.getElementById('community-status').textContent = 'Copied! Share it on Reddit or Discord.';
-        document.getElementById('com-gpu').value = '';
-        document.getElementById('com-cpu').value = '';
-        document.getElementById('com-fps').value = '';
-        document.getElementById('com-notes').value = '';
-      }).catch(() => {
-        document.getElementById('community-status').textContent = 'Failed to copy. Try again.';
-      });
+      const subject = 'PoE2 config submission: ' + gpu;
+      const body = 'GPU: ' + gpu + '\nCPU: ' + cpu + '\nAvg FPS: ' + fps + '\nPreset: ' + preset + '\nNotes: ' + (notes || 'No notes') + '\n\nSubmitted via poe2settings.com';
+      window.location.href = 'mailto:contact@poe2settings.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      document.getElementById('community-status').textContent = 'Opening your email app — press send to submit.';
     };
 
     /* ═════════ SHARE CONFIG ═════════ */

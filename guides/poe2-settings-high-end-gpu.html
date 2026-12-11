@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
+  <title>Best PoE2 Settings for High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090 (1.0.0)</title>
+  <meta name="description" content="Path of Exile 2 settings for RTX 3060 12 GB, RTX 3080, 4070, 4080 and 4090 in 1.0.0: 1440p and 4K DLSS logic, what large VRAM pools do and do not fix, and CPU-bound endgame pacing." />
+  <meta name="keywords" content="PoE2, RTX 3060 12GB, RTX 3080, RTX 4070, RTX 4080, RTX 4090, settings, 1.0.0, DLSS 4.5, 4K, 1440p, Vulkan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://poe2settings.com/guides/poe2-settings-high-end-gpu" />
+  <meta property="og:title" content="Best PoE2 Settings for High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090 (1.0.0)" />
+  <meta property="og:description" content="Path of Exile 2 settings for RTX 3060 12 GB, RTX 3080, 4070, 4080 and 4090 in 1.0.0: 1440p and 4K DLSS logic, what large VRAM pools do and do not fix, and CPU-bound endgame pacing." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
+  <meta property="og:url" content="https://poe2settings.com/guides/poe2-settings-high-end-gpu" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
+  <meta name="twitter:title" content="Best PoE2 Settings for High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090 (1.0.0)" />
+  <meta name="twitter:description" content="Path of Exile 2 settings for RTX 3060 12 GB, RTX 3080, 4070, 4080 and 4090 in 1.0.0: 1440p and 4K DLSS logic, what large VRAM pools do and do not fix, and CPU-bound endgame pacing." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Best PoE2 Settings for High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090 (1.0.0)",
+    "description": "Path of Exile 2 settings for RTX 3060 12 GB, RTX 3080, 4070, 4080 and 4090 in 1.0.0: 1440p and 4K DLSS logic, what large VRAM pools do and do not fix, and CPU-bound endgame pacing.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11"
+  }
+  </script>
+  <link rel="stylesheet" href="../assets/tailwind.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+    :root { --bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6); }
+    * { margin:0;padding:0;box-sizing:border-box; }
+    body { font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased; }
+    .glass { background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px; }
+    .glass-card { background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px; }
+    .nav-link { color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s; }
+    .nav-link:hover { color:var(--text-primary); }
+    ::selection { background:rgba(16,185,129,.25);color:#fff; }
+    ::-webkit-scrollbar { width:8px; } ::-webkit-scrollbar-track { background:var(--bg-primary); } ::-webkit-scrollbar-thumb { background:#1E293B;border-radius:4px; }
+    article h2 { color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem; }
+    article h3 { color:var(--text-primary);font-size:1.1rem;font-weight:600;margin-top:1.75rem;margin-bottom:.6rem; }
+    article p { color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem; }
+    article ul, article ol { color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem; }
+    article li { margin-bottom:.4rem; }
+    article strong { color:var(--text-primary); }
+    article a { color:var(--accent-blue); }
+    article a:hover { text-decoration:underline; }
+    article code { color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem; }
+    article pre { background:#0B0F1A;border:1px solid rgba(255,255,255,.04);border-radius:12px;padding:1.25rem;overflow-x:auto;margin-bottom:1rem; }
+    article pre code { background:none;padding:0;font-size:.8rem;color:var(--text-secondary); }
+  </style>
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+</head>
+<body>
+  <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
+    <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
+      <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">⏣</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
+      <div class="flex items-center gap-6">
+        <a href="/" class="nav-link">Config Generator</a>
+        <a href="poe2-1-0-full-release-december" class="nav-link">1.0 Guide</a>
+        <a href="/guides/" class="nav-link">All Guides</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-28 pb-20 px-4 md:px-8">
+    <div class="max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">GPU Guide &mdash; High-End / 12 GB+</div>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">Best PoE2 Settings for High-End GPUs — RTX 3060 12 GB, 3080, 4070, 4080 & 4090 (1.0.0)</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">December 2026 &middot; Reviewed against the 1.0.0 patch notes</p>
+
+      <article class="glass-card p-6 md:p-10">
+        <figure style="margin:0 0 1.5rem;"><img src="../images/hero-rtx-4080.jpg" alt="Dark illustration of a high-end gaming graphics card with emerald-green accent lighting" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;"></figure>
+
+
+        <p>High-end Path of Exile 2 is not about whether the game runs &mdash; on an RTX 3060 12 GB, 3080, 4070, 4080 or 4090 it plainly does &mdash; but about where the bottleneck moves once the GPU stops being the obvious limit. In this tier the constraints become CPU simulation in juiced maps, frame pacing at high refresh rates, and the temptation to spend a large VRAM pool on settings whose cost is frame time rather than memory. This guide is organised around that shift: what each card's memory pool actually buys you, which settings remain expensive no matter how much VRAM you own, and how to configure for 1440p and 4K without turning a strong system into an uneven one.</p>
+        <p>Reviewed against the 1.0.0 patch notes: GGG states CPU performance improves by up to 25% in 1.0.0, an official claim quoted here rather than a promise for any specific system, and it is arguably the most relevant 1.0.0 change for this tier because dense endgame content is so often CPU-bound. The notes also add DLSS 4.5, FSR 4.1 and XeSS 3.0; on these Nvidia cards DLSS is the natural upscaler, with XeSS available if you prefer its reconstruction character.</p>
+
+        <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
+          <p class="text-sm" style="margin-bottom:0;"><strong>Use our interactive <a href="/">PoE2 Config Generator</a></strong> for a starting config, then use this guide to decide how much of your headroom to spend on resolution versus frame pacing.</p>
+        </div>
+
+        <h2>What the Memory Pool Buys &mdash; and What It Does Not</h2>
+        <p>The <strong>RTX 3060 12 GB</strong> is the interesting outlier: modest compute, generous memory. Its 12 GB removes texture-streaming anxiety at 1080p and makes a careful 1440p viable, but shader throughput still caps how much GI, shadow and reflection work it can do, so it should borrow mainstream settings with high-end texture choices. The <strong>RTX 3080</strong> is the reverse &mdash; strong Ampere compute and a wide bus, but the common 10 GB model (a 12 GB variant also exists) is the tightest pool in this group, so at 4K it behaves like a mainstream card for texture budgeting while rendering like a high-end one. The <strong>RTX 4070 (12 GB, Ada)</strong> is the balanced 1440p card: enough memory, DLSS frame generation, and efficiency that keeps clocks stable. The <strong>RTX 4080 (16 GB)</strong> and <strong>RTX 4090 (24 GB)</strong> effectively remove VRAM from the conversation at any resolution PoE2 offers; their limits are CPU simulation, power and heat, and your monitor.</p>
+        <p>The key insight is that VRAM buys <em>asset residency</em> &mdash; textures staying loaded, fewer pop-in hitches, freedom to run Ultra textures &mdash; while settings like Global Illumination, shadows and reflections spend <em>frame time</em> on every single frame regardless of pool size. A 4090 owner who maxes GI for juiced maps has not used the card wrong, but should expect the cost to appear exactly where CPU load also peaks, compounding the dip.</p>
+
+        <h2>Recommended Settings by Card</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Setting</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Recommendation &amp; why</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Renderer: Vulkan first</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Community reports generally favour Vulkan for frame pacing at high refresh rates, where driver overhead is a larger share of a short frame. At 4K on a 4080/4090 the gap narrows because frames are longer; either renderer is defensible, but switch deliberately and let the shader cache rebuild. See <a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan</a>.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Global Illumination: Low for mapping, Medium for campaign</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">GI remains the most expensive pass even here. 4070 and above can afford Medium in campaign and light mapping; for juiced endgame Low protects frame pacing when particle and CPU load spike together. The 3060 12 GB should stay at Low despite its memory pool &mdash; GI is a compute cost.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Shadow Quality: Low&ndash;Medium</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Medium is reasonable at 1440p on 4070-class and above. At 4K or in dense content Low is nearly indistinguishable mid-combat and returns real frame time.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Texture Quality: High&ndash;Ultra by pool</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Ultra suits 12 GB and above at 1440p, and 16 GB+ at 4K. The 10 GB 3080 at 4K should use High; its compute can render Ultra textures that its pool cannot comfortably keep resident in asset-dense maps.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Lighting &amp; Reflections: Medium&ndash;High / Low</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Lighting scales gracefully in this tier. Reflections stay a per-pixel cost: Low at 4K, Medium at 1440p if you value wet-ground sheen in campaign areas.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Reflex: On + Boost</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">At high frame rates the render queue is a meaningful share of system latency. Keep Reflex on, and always pair it with frame generation on 40-series cards.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Frame-rate cap: just under refresh</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Uncapped output on a 4090 mostly buys heat and wider frame-time variance. Cap near your display's refresh with variable refresh rate enabled; the <a href="poe2-gsync-freesync">G-Sync / FreeSync guide</a> explains the pairing.</td></tr></tbody></table>
+        <h2>Resolution and Upscaling Logic</h2>
+        <p>Think of upscaling in this tier as a pacing tool rather than a rescue. At <strong>1440p</strong>, the 4070 and above can run native or DLSS Quality; Quality reconstructs from a high internal resolution, looks close to native in motion, and banks frame time for the moments maps get dense &mdash; which is precisely when you want the reserve. The 3060 12 GB at 1440p should use DLSS Balanced and mainstream-grade GI/shadow choices, letting its memory pool carry texture quality instead. At <strong>4K</strong>, DLSS Quality on a 4080/4090 and Balanced as the juiced-map step is the sensible ladder; the 3080 at 4K belongs on Balanced with High textures, because both its frame-time and memory budgets are tighter than its badge suggests. DLSS 4.5 in 1.0.0 updates the reconstruction model in the menu; whichever preset you choose, judge it by ground-effect readability and loot-label stability in motion, not by a static screenshot.</p>
+        <p>Frame generation (4070 and above) smooths camera pans and raises the displayed rate, but it interpolates between rendered frames and adds a latency cost that Reflex only partly offsets. In a game where a telegraphed slam demands a dodge, many players prefer a lower, honestly rendered rate with tighter input response. Treat frame generation as a campaign and light-mapping polish option, and be ready to disable it for bossing or juiced content if inputs feel detached.</p>
+
+        <h2>Scene Profiles</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:.925rem;"><thead><tr style="border-bottom:1px solid rgba(255,255,255,.12);"><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Scene</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">What limits you</th><th style="text-align:left;padding:.4rem .75rem .4rem 0;color:var(--text-secondary);font-weight:600;">Adjustment</th></tr></thead><tbody><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Town / hideout</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">Asset variety from other players; even 24 GB cards hitch if streaming churns, though far less often.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">No profile change. Persistent town hitches on this tier usually mean shader cache or storage, not settings &mdash; see the <a href="poe2-town-fps-fix">town guide</a>.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Campaign &amp; regular mapping</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">GPU at your chosen resolution; the one scene where visual luxury is affordable.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">GI Medium, shadows Medium, native or DLSS Quality, frame generation if you like it. This is the screenshot profile.</td></tr><tr style="border-bottom:1px solid rgba(255,255,255,.06);"><td style="padding:.55rem .75rem .55rem 0;width:30%;vertical-align:top;color:var(--text-primary);"><strong>Juiced endgame &amp; bossing</strong></td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">CPU simulation and particle overdraw; the GPU often waits on the CPU in the densest moments.</td><td style="padding:.55rem .75rem .55rem 0;vertical-align:top;color:var(--text-secondary);">GI Low, reflections Low/Off, DLSS Quality or Balanced, frame generation off for bossing. If the graph shows CPU saturation, the fix is content or CPU-side &mdash; <a href="poe2-cpu-bottleneck-fix">CPU bottleneck guide</a> &mdash; not a bigger GPU setting.</td></tr></tbody></table>
+        <h2>Troubleshooting on Strong Hardware</h2>
+        <ol>
+          <li><strong>Read the performance graph before changing anything.</strong> On this tier the most common diagnosis is a CPU-bound dip in dense content on a system whose owner keeps lowering graphics settings. The <a href="poe2-performance-graph-guide">performance graph guide</a> shows how to tell the limiters apart.</li>
+          <li><strong>Distinguish pacing problems from rate problems.</strong> A high average with visible judder points at frame-time variance: cap near refresh, enable variable refresh rate properly, and avoid uncapped output that lets clocks and queues oscillate.</li>
+          <li><strong>Expect shader-cache hitches after patches and driver updates</strong>, even on a 4090. They fade as caches rebuild; do not re-tune a working setup based on the first map of a patch.</li>
+          <li><strong>Check power and thermal behaviour on 4080/4090 systems.</strong> Transient power spikes and case airflow can cause clock drops that masquerade as game stutter, particularly with uncapped frame rates. A sensible cap is also a stability measure.</li>
+          <li><strong>On the 10 GB 3080, audit texture settings at 4K first</strong> when hitches track new areas; it is the one card here that can still spill.</li>
+        </ol>
+
+        <h2>About production_Config.ini</h2>
+        <p>High-end configs circulating in the community often set very large streaming-cache values in <code>production_Config.ini</code> on the theory that a big pool should be filled. Those keys are <strong>community-reported</strong>, not officially documented, and the game may rewrite or ignore values it does not recognise; an oversized pool also does nothing for the frame-time costs that actually limit this tier. Prefer in-game settings, back up the file before any edit, change one key at a time, and confirm persistence after restart. If a downloaded config maxes every value, it was written for screenshots, not for juiced maps.</p>
+        <p>Related reading: <a href="poe2-cpu-bottleneck-fix">CPU bottleneck fix</a>, <a href="poe2-performance-graph-guide">performance graph guide</a>, <a href="poe2-best-endgame-settings">best endgame settings</a>, <a href="poe2-competitive-settings">competitive settings</a>, and the <a href="/guides/">guides index</a>.</p>
+
+
+        <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">This guide is based on how the official graphics options work, the rendering pipeline behind them, and community-reported behaviour on each card tier. It does not promise a specific frame rate: your CPU, driver version, resolution and the content you run will decide the result. Settings reviewed against the 1.0.0 patch notes.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com — Unofficial fan site</p>
+      <div class="flex gap-4 text-xs">
+        <a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a>
+        <a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a>
+        <a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a>
+        <a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+        <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

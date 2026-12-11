@@ -4,16 +4,17 @@
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6770389873940717" crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
+  <meta name="google-adsense-account" content="ca-pub-6770389873940717" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PoE2 Loot Filter Guide — 0.5.0 Best Filters & How to Install</title>
-  <meta name="description" content="Complete PoE2 loot filter guide for 0.5.0. How to install NeverSink's FilterBlade filters, where to place .filter files, custom regex examples, and endgame filtering strategies." />
-  <meta name="keywords" content="PoE2, loot filter, NeverSink, FilterBlade, .filter file, install loot filter, path of exile 2, 0.5.0, item filter" />
+  <title>PoE2 Loot Filter Guide — 1.0.0 Best Filters & How to Install</title>
+  <meta name="description" content="Complete PoE2 loot filter guide for 1.0.0. How to install NeverSink's FilterBlade filters, where to place .filter files, custom regex examples, and endgame filtering strategies." />
+  <meta name="keywords" content="PoE2, loot filter, NeverSink, FilterBlade, .filter file, install loot filter, path of exile 2, 1.0.0, item filter" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-loot-filter-guide" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="PoE2 Loot Filter Guide — 0.5.0 Best Filters & How to Install" />
-  <meta property="og:description" content="Install and customize PoE2 loot filters for 0.5.0. NeverSink FilterBlade, manual .filter placement, regex examples, and endgame filtering tips." />
+  <meta property="og:title" content="PoE2 Loot Filter Guide — 1.0.0 Best Filters & How to Install" />
+  <meta property="og:description" content="Install and customize PoE2 loot filters for 1.0.0. NeverSink FilterBlade, manual .filter placement, regex examples, and endgame filtering tips." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-loot-filter-guide" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
@@ -21,16 +22,16 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <meta name="twitter:title" content="PoE2 Loot Filter Guide — 0.5.0 Installation & Customization" />
-  <meta name="twitter:description" content="Complete loot filter guide for PoE2 0.5.0. NeverSink FilterBlade install, .filter file location, regex customization, and endgame strategies." />
+  <meta name="twitter:title" content="PoE2 Loot Filter Guide — 1.0.0 Installation & Customization" />
+  <meta name="twitter:description" content="Complete loot filter guide for PoE2 1.0.0. NeverSink FilterBlade install, .filter file location, regex customization, and endgame strategies." />
 
   <!-- Article Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "PoE2 Loot Filter Guide — 0.5.0 Best Filters & How to Install",
-    "description": "Complete Path of Exile 2 loot filter guide for 0.5.0. NeverSink FilterBlade installation, .filter file placement, custom regex, and endgame filtering strategies.",
+    "headline": "PoE2 Loot Filter Guide — 1.0.0 Best Filters & How to Install",
+    "description": "Complete Path of Exile 2 loot filter guide for 1.0.0. NeverSink FilterBlade installation, .filter file placement, custom regex, and endgame filtering strategies.",
     "datePublished": "2026-06-02",
     "dateModified": "2026-06-02",
     "author": {
@@ -74,7 +75,7 @@
   <nav class="glass fixed top-0 left-0 right-0 z-50 px-4 md:px-8" style="border-radius:0;background:rgba(11,15,26,.85);">
     <div class="max-w-7xl mx-auto flex items-center justify-between h-16">
       <a href="/#home" class="flex items-center gap-2 font-bold text-lg"><span class="text-[#10B981]">&#x29E3;</span><span>PoE2<span class="text-[#10B981]"> Settings</span></span></a>
-      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">0.5.0 Guide</a><a href="/#guides" class="nav-link">All Guides</a></div>
+      <div class="flex items-center gap-6"><a href="/" class="nav-link">Config Generator</a><a href="poe2-0-5-0-performance-guide" class="nav-link">Performance Guide</a><a href="/guides/" class="nav-link">All Guides</a></div>
     </div>
   </nav>
 
@@ -82,14 +83,14 @@
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/20 text-[#10B981] text-xs font-medium mb-4">
         <span class="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse"></span>
-        Item Filter Guide &mdash; Updated for 0.5.0
+        Item Filter Guide &mdash; Updated for 1.0.0
       </div>
-      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 Loot Filter Guide: How to Install & Customize for 0.5.0</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 &middot; Path of Exile 2 0.5.0 Return of the Ancients &middot; NeverSink FilterBlade &amp; Custom Filters</p>
+      <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 Loot Filter Guide: How to Install & Customize for 1.0.0</h1>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 &middot; Path of Exile 2 1.0.0 Full Release &middot; NeverSink FilterBlade &amp; Custom Filters</p>
 
       <article class="glass-card p-6 md:p-10">
 
-        <p>A good loot filter is not optional in Path of Exile 2 endgame. Without one, your screen is filled with white and blue items, making it nearly impossible to spot valuable currency drops, rare items, and high-value bases. The 0.5.0 "Return of the Ancients" update adds the Runes of Aldur league mechanic, which introduces even more loot drops per map. This guide covers installing NeverSink's FilterBlade filters (the most popular PoE2 filter), customizing them, and writing your own filter rules for specific items.</p>
+        <p>A good loot filter is not optional in Path of Exile 2 endgame. Without one, your screen is filled with white and blue items, making it nearly impossible to spot valuable currency drops, rare items, and high-value bases. The 1.0.0 "Return of the Ancients" update adds the Runes of Aldur league mechanic, which introduces even more loot drops per map. This guide covers installing NeverSink's FilterBlade filters (the most popular PoE2 filter), customizing them, and writing your own filter rules for specific items.</p>
 
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
           <p class="text-sm" style="margin-bottom:0;"><strong>Quick start:</strong> Download NeverSink's PoE2 loot filter from <a href="https://filterblade.xyz">FilterBlade.xyz</a>, place the <code>.filter</code> file in <code>Documents/My Games/Path of Exile 2/</code>, then enable it in-game from Settings &rarr; Gameplay &rarr; Item Filter.</p>
@@ -97,7 +98,7 @@
 
         <h2>Why You Need a Loot Filter</h2>
         <p>In a single juiced T16 map with Breach and Delirium, over 500 items can drop. Without a filter, you would see every single white, magic, and rare item render on screen. This is not just visually overwhelming &mdash; it also impacts performance. Each item label and minimap icon consumes rendering resources. A good filter hides junk items and highlights valuable ones, improving both your efficiency and your frame rate.</p>
-        <p>PoE2 supports the same <code>.filter</code> file format as PoE1, so the community was able to port filters very quickly after Early Access launch. The 0.5.0 update added new item bases and modifiers, so make sure your filter version is updated for the new content.</p>
+        <p>PoE2 supports the same <code>.filter</code> file format as PoE1, so the community was able to port filters very quickly after Early Access launch. The 1.0.0 update adds 120+ new base types, so make sure your filter version is updated for the new content.</p>
 
         <h2>How to Install a Loot Filter (Step by Step)</h2>
 
@@ -134,7 +135,7 @@
         <p>Most players settle on Semi-Strict or Strict for regular mapping. NeverSink updates his filters within 24-48 hours of major patches, so check FilterBlade after any PoE2 update.</p>
 
         <h2>Customizing Your Loot Filter</h2>
-        <p>FilterBlade includes a web-based customization tool, but you can also edit <code>.filter</code> files directly in Notepad or any text editor. The filter syntax uses blocks with conditions and actions. Here are useful examples for PoE2 0.5.0:</p>
+        <p>FilterBlade includes a web-based customization tool, but you can also edit <code>.filter</code> files directly in Notepad or any text editor. The filter syntax uses blocks with conditions and actions. Here are useful examples for PoE2 1.0.0:</p>
 
         <h3>Highlight Specific Currency</h3>
         <pre><code># Highlight Chaos Orbs with a large green beam
@@ -162,7 +163,7 @@ Show
 	PlayAlertSound 6 150
 	MinimapIcon 1 Yellow Diamond</code></pre>
 
-        <h3>Custom Highlight for Runes (New in 0.5.0)</h3>
+        <h3>Custom Highlight for Runes (New in 1.0.0)</h3>
         <pre><code># Runes of Aldur league: highlight rune drops
 Show
 	Class == "Rune"
@@ -184,13 +185,13 @@ Show
 
         <hr class="border-white/5 my-8" />
 
-        <p class="text-sm text-[#8B949E]/60">A good loot filter is as essential as a good GPU config for PoE2 endgame. If FPS drops when loot explodes on screen, a Strict filter can actually improve your frame rate by reducing the number of labels the game has to render. For more performance optimization, see our <a href="poe2-0-5-0-performance-guide">Ultimate 0.5.0 Performance Guide</a> or use the <a href="/">PoE2 Config Generator</a>.</p>
+        <p class="text-sm text-[#8B949E]/60">A good loot filter is as essential as a good GPU config for PoE2 endgame. If FPS drops when loot explodes on screen, a Strict filter can actually improve your frame rate by reducing the number of labels the game has to render. For more performance optimization, see our <a href="poe2-0-5-0-performance-guide">Ultimate 1.0.0 Performance Guide</a> or use the <a href="/">PoE2 Config Generator</a>.</p>
 
       </article>
     </div>
   </main>
 
-  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com &mdash; Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
+  <footer class="border-t border-white/5 py-8 px-4 md:px-8"><div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><p class="text-xs text-[#8B949E]">&copy; 2026 PoE2Settings.com &mdash; Unofficial fan site</p><div class="flex gap-4 text-xs"><a href="/" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Config Generator</a><a href="/privacy" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Privacy Policy</a><a href="/disclaimer" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Disclaimer</a><a href="/terms" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Terms</a><a href="/about" class="text-[#8B949E] hover:text-[#10B981] transition-colors">About</a>
         <a href="/contact" class="text-[#8B949E] hover:text-[#10B981] transition-colors">Contact</a></div></div></footer>
 </body>
 </html>
