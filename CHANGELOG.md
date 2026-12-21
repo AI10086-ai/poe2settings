@@ -5,6 +5,13 @@
 
 ## 未发布（进行中）
 
+### 2026-12-21 薄指南扩写（AdSense 重审前预审跟进）
+- 背景：12 月 18 日预审发现 5 篇指南正文偏薄（controls/gsync/windows-11/dx12-vs-vulkan/performance-graph），赶在 12 月 25 日重审判断前扩写并留重新抓取时间。
+- 五篇正文扩至 1,245–1,422 词（article 口径）：只加可核实内容（选项含义、取舍逻辑、常见误区、排查步骤），无新增跑分/FPS 数字、无实测口吻；每篇补相关指南内链至 8–12 条（无后缀风格）。
+- 修正 controls 页拼写 "flaks"→"flasks"；五篇正文更新日期统一为 Updated December 2026 for 1.0.0，schema dateModified 统一 2026-12-21。
+- 顺带清除 windows 页残留无出处数字与 "tested systems"、performance-graph 页 "Benchmark" 标题等旧口径；禁用词 grep 五文件 0 命中，内链全量解析 0 坏链，HTML 标签配平通过。
+- 未动 ads.txt、_redirects、sitemap 与其他页面。
+
 ### 2026-12-11 全面整改（续七，验收）
 - 验收自查：T1 原 grep + 变体（We've tested/frame-time measurements/benchmarked/stress tests/were tested/community-tested）在全部 HTML 中 0 命中（frame-time 技术用法保留 30 处）；旧 16 slug 站内残留引用 0；sitemap 34 条全部对应真实文件；站内链接全量解析 0 坏链；HTML 标签配平抽查通过（index.html datalist option 为 HTML5 合法省略闭合）；adsense meta 与页脚 Terms 覆盖全站（404 除外）。contact 页两处"you tested on"改为中性表述使 grep 归零。
 

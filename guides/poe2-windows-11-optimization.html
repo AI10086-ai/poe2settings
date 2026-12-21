@@ -11,13 +11,13 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://poe2settings.com/guides/poe2-windows-11-optimization" />
   <meta property="og:title" content="PoE2 Windows 11 Optimization Guide — Best Settings for 1.0.0" />
-  <meta property="og:description" content="Windows 11 tweaks for PoE2 1.0.0: disable memory integrity, fix network throttling, game mode, core isolation, and registry edits for a measurable FPS gain." />
+  <meta property="og:description" content="Windows 11 tweaks for PoE2 1.0.0: disable memory integrity, fix network throttling, game mode, core isolation, and registry edits with the trade-offs explained." />
   <meta property="og:type" content="article" />
   <meta property="og:image" content="https://poe2settings.com/assets/og.png" />
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-windows-11-optimization" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 Windows 11 Optimization Guide — Best Settings for 1.0.0","description":"Windows 11 tweaks for PoE2 1.0.0: disable memory integrity, fix network throttling, game mode, registry edits for a measurable FPS gain.","datePublished":"2026-06-02","dateModified":"2026-06-02"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 Windows 11 Optimization Guide — Best Settings for 1.0.0","description":"Windows 11 tweaks for PoE2 1.0.0: disable memory integrity, fix network throttling, game mode, registry edits with the trade-offs explained.","datePublished":"2026-06-02","dateModified":"2026-12-21"}</script>
   <link rel="stylesheet" href="../assets/tailwind.css" />
   <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');:root{--bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6);}*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased;}.glass{background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px;}.glass-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px;}.nav-link{color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s;}.nav-link:hover{color:var(--text-primary);}::selection{background:rgba(16,185,129,.25);color:#fff;}::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--bg-primary);}::-webkit-scrollbar-thumb{background:#1E293B;border-radius:4px;}article h2{color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;}article p{color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem;}article ul{color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem;}article li{margin-bottom:.4rem;}article strong{color:var(--text-primary);}article a{color:var(--accent-blue);}article code{color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem;}</style>
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -34,14 +34,14 @@
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#3B82F6] text-xs font-medium mb-4">OS Tuning &mdash; Windows 11</div>
       <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 Windows 11 Optimization Guide (1.0.0)</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · 8 registry and settings tweaks for a measurable FPS gain</p>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Updated December 2026 for 1.0.0 · 8 registry and settings tweaks, with the trade-offs explained</p>
       <article class="glass-card p-6 md:p-10">
         <p>Windows 11's default configuration is optimized for general use, not gaming — and especially not for PoE2's unique CPU and I/O demands. These tweaks disable security features that hurt gaming performance, fix network throttling that causes latency spikes, and ensure your system dedicates resources to the game.</p>
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);"><p class="text-sm" style="margin-bottom:0;"><strong>Important:</strong> Some of these tweaks reduce system security (disabling Memory Integrity). Evaluate the trade-off for your use case. Our <a href="/">Config Generator</a> handles all in-game settings regardless of your OS configuration.</p></div>
         <h2>1. Disable Memory Integrity (Core Isolation)</h2>
         <p>Windows Security → Device Security → Core Isolation → Memory Integrity → <strong>OFF</strong>. This virtualization-based security feature reserves CPU capacity for hypervisor overhead. In PoE2, which is heavily CPU-bound in endgame, disabling it can recover FPS on Ryzen and Intel systems. Restart required. Only re-enable if you work with untrusted applications on the same machine.</p>
         <h2>2. Disable Virtual Machine Platform (VMP)</h2>
-        <p>Control Panel → Programs → Turn Windows Features On/Off → <strong>Virtual Machine Platform → OFF</strong>. Hyper-V and VMP interfere with GPU scheduling. Some anti-cheat systems require VMP — PoE2 does not. Disabling it improves 1% lows by ~4% on tested systems.</p>
+        <p>Control Panel → Programs → Turn Windows Features On/Off → <strong>Virtual Machine Platform → OFF</strong>. Hyper-V and VMP interfere with GPU scheduling. Some anti-cheat systems require VMP — PoE2 does not. On systems where virtualisation overhead is part of the problem, disabling it removes that overhead; the size of any change depends on the rest of the hardware.</p>
         <h2>3. Network Throttling Registry Fix</h2>
         <p>Windows throttles network traffic for multimedia applications by default. This causes PoE2 latency spikes. Fix it:</p>
         <ul>
@@ -53,13 +53,42 @@
         <h2>4. Game Mode → ON + GPU Scheduling</h2>
         <p>Settings → Gaming → Game Mode → <strong>ON</strong>. Then Settings → System → Display → Graphics → Change default graphics settings → <strong>Hardware-accelerated GPU scheduling → ON</strong>. HAGS reduces CPU overhead on the WDDM graphics driver scheduler. Combined with Game Mode, this gives PoE2 priority access to GPU resources.</p>
         <h2>5. Disable Xbox Game Bar + Background Recording</h2>
-        <p>Settings → Gaming → Xbox Game Bar → <strong>OFF</strong>. Then Captures → <strong>Background recording → OFF</strong>. The Game Bar's DVR feature keeps a constant 30-second video buffer in memory, consuming GPU encoder resources. This directly competes with PoE2's rendering and can cost 2-5% FPS.</p>
+        <p>Settings → Gaming → Xbox Game Bar → <strong>OFF</strong>. Then Captures → <strong>Background recording → OFF</strong>. The Game Bar's DVR feature keeps a constant 30-second video buffer in memory, consuming GPU encoder resources. This directly competes with PoE2's rendering and memory bandwidth, which is why background recording is a common suspect when frame delivery is uneven.</p>
         <h2>6. High Performance Power Plan</h2>
         <p>Control Panel → Power Options → <strong>High Performance</strong> or <strong>Ultimate Performance</strong>. Standard and Balanced plans allow CPU core parking and clock-throttling. In PoE2, this causes frame-time spikes when the CPU needs to ramp back up after a quiet moment in hideout. High Performance prevents this.</p>
         <h2>7. Disable Mouse Acceleration (Enhance Pointer Precision)</h2>
         <p>Settings → Bluetooth & devices → Mouse → Additional mouse settings → Pointer Options → <strong>UNCHECK "Enhance pointer precision"</strong>. Mouse acceleration interferes with PoE2's raw input mode. Even with raw input ON in-game, Windows pointer processing can add input lag.</p>
         <h2>8. Set PoE2 to High CPU Priority</h2>
         <p>Launch PoE2 → Task Manager → Details → find <code>PathOfExile_KG.exe</code> → right-click → Set Priority → <strong>High</strong>. This tells Windows to schedule this thread before most others. Note: this resets each session. Use Process Lasso to persist it. Disable CPU Core 0 for PoE2 in Process Lasso if you experience background stutter.</p>
+        <h2>Before You Change Anything</h2>
+        <p>Operating-system tweaks differ from in-game settings in one important way: they affect everything on the machine, not just PoE2, and some of them trade away security or features other software relies on. Three habits keep this guide safe to follow. First, create a Windows restore point before the first change, so any single tweak can be undone cleanly. Second, change one thing at a time and play a normal session before changing the next; applying all eight at once means that if something breaks — or improves — you will never know which change was responsible. Third, write down the original value of anything you alter, especially registry entries. A note with the old value turns a mistake into a two-minute reversal instead of a research project. If a tweak's benefit is not obvious in your own sessions, reverting it is a perfectly good outcome: a default you understand beats a tweak you merely hope is helping.</p>
+        <h2>Who Should Skip Which Tweak</h2>
+        <p>Not every item above belongs on every PC. Memory Integrity and Virtual Machine Platform are security and virtualisation features; if the same machine runs work software, virtual machines, emulators, or other games whose anti-cheat expects virtualisation features to be present, leave them alone and take the smaller, safer wins elsewhere in this list. The network throttling registry edit is the item to treat with the most respect: the registry is unforgiving of typos, so export the key before editing it, and double-check that you are changing the exact value named rather than creating a lookalike. High Performance power plans suit desktop PCs; on a laptop they cost battery and add heat, so a plugged-in-only approach makes more sense there. Mouse acceleration is the one change with no real downside for gaming, though your desktop cursor will feel different for a day or two while you adjust.</p>
+        <h2>Background Load: The Unglamorous Win</h2>
+        <p>Before registry edits, it is worth checking what else is competing with the game. Browsers with many tabs, chat apps with hardware acceleration, recording and overlay software, cloud-sync clients, and launchers updating other games all consume CPU, memory, or disk attention in the background. PoE2's heavy moments — dense packs, town, loading into a new zone — are exactly when that background load shows up as stutter. A quick pass through Task Manager's startup list, disabling launchers and updaters you do not need at boot, often helps more than exotic tweaks and carries no security trade-off. The same logic applies to storage and memory headroom: our <a href="poe2-ram-requirements">RAM Requirements Guide</a> and <a href="poe2-ssd-vs-hdd">SSD vs HDD comparison</a> cover the hardware side, and the <a href="poe2-performance-graph-guide">Performance Graph Guide</a> shows how to see background interference in the frame-time graph before changing anything.</p>
+        <h2>Common Windows-Tweak Misconceptions</h2>
+        <ul>
+          <li><strong>&quot;Realtime&quot; priority is better than High.</strong> It is not a gaming setting; it can starve the input, audio, and system processes the game itself depends on, and Windows may ignore or reset it. High is the ceiling worth using.</li>
+          <li><strong>Disabling services wholesale frees performance.</strong> Random service-disabling lists break updates, printing, search, and security features for gains that are usually imaginary. Target specific, understood items instead.</li>
+          <li><strong>Registry cleaners and &quot;game boosters&quot; help.</strong> They mostly add another background process and another thing to go wrong. The manual changes in this guide cover the legitimate ground.</li>
+          <li><strong>Every tweak helps every PC.</strong> A CPU-bound system and a GPU-bound system respond to different changes. If the graphs show the GPU as the limit, operating-system CPU tweaks will do little; see our <a href="poe2-cpu-bottleneck-fix">CPU Bottleneck Fix Guide</a> for reading that distinction.</li>
+          <li><strong>More tweaks stacked means more performance.</strong> Past the handful of understood changes, each addition mostly adds risk and makes future troubleshooting harder.</li>
+        </ul>
+        <h2>If Something Gets Worse</h2>
+        <p>Work backwards in the order you changed things, most recent first, restoring the original values you noted. Registry edits revert by restoring the exported key or the old value; feature toggles revert in the same settings pages where you changed them; the restore point is the fallback if you cannot identify the culprit. If instability started after a driver or Windows update rather than your own changes, that timing is the clue — check our <a href="poe2-crashing-fix">Crashing Fix Guide</a> and <a href="poe2-driver-settings">Driver Settings Guide</a> before undoing tweaks that were fine yesterday. And if the problem is latency rather than frame rate, the <a href="poe2-network-settings">Network Settings Guide</a> is the more relevant stop than any setting on this page.</p>
+
+        <h2>Related Guides</h2>
+        <ul>
+          <li><a href="poe2-cpu-bottleneck-fix">CPU Bottleneck Fix Guide</a> — telling CPU limits apart from GPU limits</li>
+          <li><a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> — uneven frame delivery and its usual causes</li>
+          <li><a href="poe2-driver-settings">Driver Settings Guide</a> — Nvidia and AMD control-panel configuration</li>
+          <li><a href="poe2-network-settings">Network Settings Guide</a> — gateway choice and networking mode</li>
+          <li><a href="poe2-ram-requirements">RAM Requirements Guide</a> — memory headroom and settings</li>
+          <li><a href="poe2-ssd-vs-hdd">SSD vs HDD</a> — storage speed, loading, and asset streaming</li>
+          <li><a href="poe2-performance-graph-guide">Performance Graph Guide</a> — seeing background interference in the graphs</li>
+          <li><a href="poe2-input-lag-fix">Input Lag Fix Guide</a> — latency settings across game, driver, and display</li>
+        </ul>
+
         <p class="text-sm text-[#8B949E]/60 mt-8">After applying these tweaks, use our <a href="/">Config Generator</a> to get the perfect in-game settings for your hardware.</p>
       </article>
     </div>

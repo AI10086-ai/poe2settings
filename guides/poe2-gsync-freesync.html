@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-gsync-freesync" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 G-Sync & FreeSync Guide — Best VRR Settings (1.0.0)","description":"Optimize G-Sync/FreeSync for PoE2 1.0.0. Eliminate tearing, reduce lag, configure VRR correctly.","datePublished":"2026-06-02","dateModified":"2026-06-02"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 G-Sync & FreeSync Guide — Best VRR Settings (1.0.0)","description":"Optimize G-Sync/FreeSync for PoE2 1.0.0. Eliminate tearing, reduce lag, configure VRR correctly.","datePublished":"2026-06-02","dateModified":"2026-12-21"}</script>
   <link rel="stylesheet" href="../assets/tailwind.css" />
   <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');:root{--bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6);}*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased;}.glass{background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px;}.glass-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px;}.nav-link{color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s;}.nav-link:hover{color:var(--text-primary);}::selection{background:rgba(16,185,129,.25);color:#fff;}::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--bg-primary);}::-webkit-scrollbar-thumb{background:#1E293B;border-radius:4px;}article h2{color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;}article h3{color:var(--accent-blue);font-size:1.15rem;font-weight:600;margin-top:1.75rem;margin-bottom:.75rem;}article p{color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem;}article ul{color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem;}article li{margin-bottom:.4rem;}article strong{color:var(--text-primary);}article a{color:var(--accent-blue);}</style>
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -34,7 +34,7 @@
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/20 text-[#10B981] text-xs font-medium mb-4">Display &mdash; VRR Optimization</div>
       <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 G-Sync & FreeSync Guide — Best VRR Settings (1.0.0)</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Eliminate tearing and reduce input lag</p>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Updated December 2026 for 1.0.0 · Eliminate tearing and reduce input lag</p>
       <article class="glass-card p-6 md:p-10">
         <p>Variable Refresh Rate (VRR) technology — G-Sync on Nvidia, FreeSync on AMD — synchronizes your monitor's refresh rate to the game's FPS, eliminating screen tearing without the input lag penalty of traditional VSync. But <strong>most players configure VRR wrong</strong> in PoE2, often leaving FPS uncapped and wondering why they still see tearing. Here is the correct configuration for 1.0.0.</p>
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);"><p class="text-sm" style="margin-bottom:0;"><strong>Quick setup:</strong> Use our <a href="/">Config Generator</a> with your monitor's refresh rate to set the correct FPS limit automatically.</p></div>
@@ -70,6 +70,42 @@
         </ul>
         <h2>Triple Buffering: The G-Sync Mistake</h2>
         <p>Many guides tell you to enable Triple Buffering with G-Sync. <strong>Don't.</strong> Triple Buffering adds a frame of latency that directly contradicts VRR's purpose. Keep it OFF in Nvidia Control Panel. The only exception is if you play with VSync ON without G-Sync — then triple buffering helps. But with G-Sync, it hurts.</p>
+        <h2>What VRR Can and Cannot Fix</h2>
+        <p>Variable refresh rate solves one specific problem: the mismatch between when the game finishes a frame and when the monitor is ready to show it. When those two rhythms disagree you get tearing, where one refresh contains parts of two frames, or the judder of traditional VSync holding frames back. VRR lets the display wait for the game within its supported range, so each frame is shown whole and as soon as it is ready. That is the entire job. VRR does not raise your frame rate, does not smooth out frame-time spikes caused by a busy CPU, and does nothing for network latency. If the game itself delivers uneven frames, VRR faithfully displays that unevenness without tearing — which is why a stuttering game can still stutter on a perfectly configured G-Sync or FreeSync monitor. Knowing this boundary stops you from chasing display settings for a problem that lives elsewhere; our <a href="poe2-performance-graph-guide">Performance Graph Guide</a> shows how to tell the two apart.</p>
+        <h2>Choosing Your FPS Cap</h2>
+        <p>The cap exists to keep you inside the VRR range, because above the monitor's maximum refresh rate there is nothing variable left to adjust. The usual rule is a cap three frames below the refresh rate, which gives the limiter a small margin for frame-rate overshoot. The arithmetic for common displays:</p>
+        <ul>
+          <li><strong>60 Hz → cap 57.</strong> On a 60 Hz screen the VRR window is narrow, so dips below the monitor's minimum range are the more common issue.</li>
+          <li><strong>120 Hz → cap 117.</strong> A comfortable target for many systems in PoE2's heavier content.</li>
+          <li><strong>144 Hz → cap 141.</strong> The most common gaming-monitor case.</li>
+          <li><strong>165 Hz → cap 162</strong> and <strong>240 Hz → cap 237</strong> follow the same minus-three rule.</li>
+        </ul>
+        <p>Where you set the cap also matters. An in-game limiter, a driver limiter, and a third-party limiter can differ in how evenly they space frames, and stacking two limiters at once can fight itself. Pick one place to cap, set the others to off or unlimited, and keep the arrangement simple enough that you can describe it from memory when something looks wrong.</p>
+        <h2>Before the Driver Settings: Display Basics</h2>
+        <p>Several plain display checks decide whether VRR can engage at all, and they are worth confirming before touching driver panels. Make sure Windows itself is set to the monitor's full refresh rate, not a lower default left over from first connection. Make sure the cable and port support that rate — an older HDMI cable or the wrong port on the monitor can silently cap you below the panel's capability. Check the monitor's own on-screen menu: many displays ship with their adaptive-sync option switched off, and no driver setting can override a monitor that has VRR disabled in its firmware. Finally, confirm the game is running in a display mode your setup handles well; if windowed or borderless behaviour differs from fullscreen on your system, that difference is a clue, not a nuisance.</p>
+        <h2>Troubleshooting: Tearing, Flicker, and Dropouts</h2>
+        <ul>
+          <li><strong>Still tearing above the cap.</strong> Something is bypassing your limiter — a second limiter set higher, a per-game profile overriding the global one, or the cap applied to the wrong executable. One limiter, one value, applied to PoE2.</li>
+          <li><strong>Tearing at low frame rates.</strong> Below the monitor's minimum VRR range, behaviour depends on the display; some repeat frames to stay in range, others fall back to fixed refresh. Raising your minimum frame rate through graphics settings helps more here than any sync toggle — see the <a href="poe2-0-5-0-performance-guide">Ultimate Performance Guide</a>.</li>
+          <li><strong>Brightness flicker in menus or loading screens.</strong> Large frame-rate swings can make some panels flicker as refresh jumps around. A cap closer to your typical frame rate reduces the swing; flicker only in menus is cosmetic, while flicker in gameplay points back to unstable frame delivery.</li>
+          <li><strong>VRR dropping out mid-session.</strong> Overlays, recording software, and hardware-accelerated apps on a second screen are frequent triggers. Close or disable them one at a time to find the culprit rather than changing everything at once.</li>
+          <li><strong>Everything looks right but feels delayed.</strong> Recheck the formula: driver VSync on, in-game VSync off, cap below refresh. In-game VSync left on is the most common cause of VRR setups feeling heavier than they should; our <a href="poe2-input-lag-fix">Input Lag Fix Guide</a> covers the rest of the latency chain.</li>
+        </ul>
+        <h2>Common Misconceptions</h2>
+        <p>Three ideas cause most VRR confusion. First, that VRR and VSync are enemies: in the standard setup they cooperate, with driver VSync handling the moments frame rate tries to leave the VRR range. Second, that a higher cap is always better: a cap your system cannot hold produces constant swings in and out of range, and a lower, stable cap often feels smoother than a higher, unstable one. Third, that VRR makes frame rate irrelevant: it removes tearing, but a low or uneven frame rate still feels low and uneven. Treat VRR as the finishing layer on top of settings that already deliver reasonably steady frames, which is the order our <a href="poe2-driver-settings">Driver Settings Guide</a> and <a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan comparison</a> assume.</p>
+
+        <h2>Related Guides</h2>
+        <ul>
+          <li><a href="poe2-driver-settings">Driver Settings Guide</a> — the full Nvidia and AMD control-panel picture</li>
+          <li><a href="poe2-input-lag-fix">Input Lag Fix Guide</a> — the rest of the latency chain beyond sync settings</li>
+          <li><a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan</a> — renderer choice and frame delivery</li>
+          <li><a href="poe2-0-5-0-performance-guide">Ultimate Performance Guide</a> — raising and stabilising frame rate itself</li>
+          <li><a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> — when uneven frames, not tearing, are the problem</li>
+          <li><a href="poe2-competitive-settings">Competitive Settings</a> — visibility and responsiveness for hardcore play</li>
+          <li><a href="poe2-windows-11-optimization">Windows 11 Optimization</a> — operating-system settings that interact with display behaviour</li>
+          <li><a href="poe2-performance-graph-guide">Performance Graph Guide</a> — confirming whether stutter is display, CPU, GPU, or network</li>
+        </ul>
+
         <p class="text-sm text-[#8B949E]/60 mt-8">For the complete FPS optimization guide including in-game settings, see our <a href="poe2-0-5-0-performance-guide">Ultimate 1.0.0 Performance Guide</a>.</p>
       </article>
     </div>

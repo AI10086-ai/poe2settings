@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://poe2settings.com/guides/poe2-performance-graph-guide" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://poe2settings.com/assets/og.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide","description":"Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency in 1.0.0.","datePublished":"2026-06-02","dateModified":"2026-06-02"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PoE2 How to Read F1 Performance Graphs — Frame Time & Latency Guide","description":"Learn to read PoE2's F1 performance overlay. Diagnose stutter, frame time spikes, and network latency in 1.0.0.","datePublished":"2026-06-02","dateModified":"2026-12-21"}</script>
   <link rel="stylesheet" href="../assets/tailwind.css" />
   <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');:root{--bg-primary:#0B0F1A;--bg-card:#161B22;--accent-green:#10B981;--accent-blue:#3B82F6;--border-subtle:rgba(255,255,255,0.06);--text-primary:#E6EDF3;--text-secondary:#8B949E;--glass-bg:rgba(22,27,34,0.6);}*{margin:0;padding:0;box-sizing:border-box;}body{font-family:'Inter',system-ui,-apple-system,sans-serif;background-color:var(--bg-primary);color:var(--text-primary);line-height:1.8;-webkit-font-smoothing:antialiased;}.glass{background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--border-subtle);border-radius:12px;}.glass-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border-subtle);border-radius:16px;}.nav-link{color:var(--text-secondary);font-size:.875rem;font-weight:500;transition:color .2s;}.nav-link:hover{color:var(--text-primary);}::selection{background:rgba(16,185,129,.25);color:#fff;}::-webkit-scrollbar{width:8px;}::-webkit-scrollbar-track{background:var(--bg-primary);}::-webkit-scrollbar-thumb{background:#1E293B;border-radius:4px;}article h2{color:var(--accent-green);font-size:1.5rem;font-weight:700;margin-top:2.5rem;margin-bottom:1rem;}article p{color:var(--text-secondary);margin-bottom:1rem;font-size:.95rem;}article ul{color:var(--text-secondary);padding-left:1.5rem;margin-bottom:1rem;font-size:.95rem;}article li{margin-bottom:.4rem;}article strong{color:var(--text-primary);}article a{color:var(--accent-blue);}article code{color:var(--accent-green);background:rgba(16,185,129,.08);padding:.1rem .4rem;border-radius:4px;font-size:.85rem;}</style>
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -34,12 +34,12 @@
     <div class="max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#10B981]/10 border border-[#10B981]/20 text-[#10B981] text-xs font-medium mb-4">Diagnostics &mdash; Performance Graphs</div>
       <h1 class="text-3xl md:text-4xl font-bold mb-4">PoE2 How to Read F1 Performance Graphs (1.0.0)</h1>
-      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Diagnose stutter, frame drops, and latency like a pro</p>
+      <p class="text-sm text-[#8B949E]/60 mb-8">June 2, 2026 · Updated December 2026 for 1.0.0 · Diagnose stutter, frame drops, and latency</p>
       <article class="glass-card p-6 md:p-10">
         <p>Press <strong>F1</strong> in PoE2 to open the performance overlay. Most players glance at the FPS number and close it. But the overlay contains <strong>four critical graphs</strong> that tell you exactly what is causing your performance issues — and whether the fix is a graphics setting, a network change, or a hardware upgrade. Here is how to read each one.</p>
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);"><p class="text-sm" style="margin-bottom:0;"><strong>Found the problem?</strong> Use our <a href="/">PoE2 Config Generator</a> to apply the correct fix based on your diagnosis.</p></div>
         <h2>Graph 1: Frame Time (The Most Important One)</h2>
-        <p>FPS is an average — it hides spikes. Frame time (measured in milliseconds) shows the actual time each frame takes to render. <strong>A flat line = smooth. Spikes = stutter.</strong></p>
+        <p>FPS is an average — it hides spikes. Frame time (shown in milliseconds) shows the actual time each frame takes to render. <strong>A flat line = smooth. Spikes = stutter.</strong></p>
         <ul>
           <li><strong>Ideal:</strong> Flat line at 6.9 ms (for 144 FPS) or 16.7 ms (for 60 FPS), with occasional micro-spikes under 2 ms variance.</li>
           <li><strong>Regular spikes every 1-2 seconds:</strong> Background process interrupting rendering (antivirus, Discord hardware acceleration, Windows Defender scan). Check background apps.</li>
@@ -65,13 +65,46 @@
           <li><strong>Packet loss >0%:</strong> Network congestion or ISP routing issues. Use the Network Throttling registry fix (see our <a href="poe2-windows-11-optimization">Windows 11 Guide</a>).</li>
           <li><strong>Latency spikes when near monsters</strong> (FPS looks fine, character stutter-walks): This is the 1.0.0 network-spike bug. Switch to Lockstep mode in Settings → Gameplay → Networking. See our <a href="poe2-0-5-0-stuttering-fix">Stuttering Fix Guide</a> for full details.</li>
         </ul>
-        <h2>How to Benchmark Properly</h2>
+        <h2>How to Compare Settings Fairly</h2>
         <ul>
           <li>Stand in <strong>hideout</strong> for baseline FPS.</li>
           <li>Run <strong>one juiced T16 map</strong> with the same scarab setup for comparison.</li>
           <li>Record <strong>both average FPS and 1% lows</strong> — 1% lows tell you about stutter, average tells you about throughput.</li>
-          <li>Always benchmark with the <strong>same content</strong>. Comparing a Breach map to a Ritual map is meaningless.</li>
+          <li>Always compare with the <strong>same content</strong>. Comparing a Breach map to a Ritual map is meaningless.</li>
         </ul>
+        <h2>Frame Time Arithmetic Worth Knowing</h2>
+        <p>Frame time and frame rate are the same information expressed two ways: frame time in milliseconds is 1000 divided by frames per second. That gives the reference points most players need. 30 FPS means each frame takes about 33.3 ms, 60 FPS about 16.7 ms, 120 FPS about 8.3 ms, and 144 FPS about 6.9 ms. The reason this matters is that equal FPS differences are not equal experiences: dropping from 144 to 120 FPS adds roughly 1.4 ms per frame, while dropping from 60 to 36 FPS adds about 11 ms — a far larger change in how the game feels, even though both are &quot;24 FPS lower&quot;. Reading the graph in milliseconds keeps your attention on the size of the dips, which is what your hands notice. A single long frame in an otherwise flat line is a hitch; a line that sits higher everywhere is a lower frame rate; a line that climbs over a session suggests something accumulating, such as memory pressure. Those three shapes point at different fixes, and telling them apart is most of the skill this overlay asks for.</p>
+        <h2>Reading the Graphs Together: Four Patterns</h2>
+        <ul>
+          <li><strong>Frame time flat, game still rubber-bands.</strong> Rendering is fine and the network graph is where the story is — latency spikes or jitter move your character without touching frame delivery. Start with gateway choice and networking mode in our <a href="poe2-network-settings">Network Settings Guide</a>.</li>
+          <li><strong>Spikes on entering new areas, smooth afterwards.</strong> This shape fits shader compilation and asset loading rather than a settings problem. It usually settles as caches fill; storage speed influences how long it lingers, which our <a href="poe2-ssd-vs-hdd">SSD vs HDD comparison</a> covers.</li>
+          <li><strong>Spikes exactly when packs explode.</strong> Correlate with the CPU and GPU lines: whichever climbs with the spikes is the limit being hit. The <a href="poe2-cpu-bottleneck-fix">CPU Bottleneck Fix Guide</a> and <a href="poe2-best-endgame-settings">Best Endgame Settings</a> address the two sides of that pattern.</li>
+          <li><strong>Everything worsens the longer the session runs.</strong> Watch the memory graph climb alongside frame time. Restarting the game clearing the problem supports a memory-pressure explanation; our <a href="poe2-ram-requirements">RAM Requirements Guide</a> covers headroom and related settings.</li>
+        </ul>
+        <h2>A One-Change Diagnosis Workflow</h2>
+        <p>The overlay rewards method. First, note the pattern before changing anything: where it happens, which graph moves, and whether it is constant or tied to specific content. Second, pick the single change that matches that pattern — one graphics setting, one background app closed, one gateway switch — and replay similar content. Third, compare the same graph in the same kind of moment, not your overall impression of a different map. Changing five settings at once and feeling an improvement teaches you nothing you can reuse next patch, and changing five settings and feeling worse leaves you unsure what to undo. Town and hideout deserve a special note: both can behave unlike maps, for opposite reasons, so a diagnosis made only in town may not survive contact with endgame content; our <a href="poe2-town-fps-fix">Town FPS Fix Guide</a> treats that case separately.</p>
+        <h2>What the Graphs Cannot Tell You</h2>
+        <p>The overlay shows symptoms with unusual clarity, but it does not name culprits. A regular frame-time spike tells you something interrupts rendering on a rhythm; it does not say whether that something is a browser tab, an overlay, a sync client, or a scheduled scan — that part is detective work in Task Manager. A latency graph shows your connection to the gateway misbehaving; it cannot separate your Wi-Fi, your provider's routing, and the gateway itself, which is why changing one of those at a time is the only way to learn which. Memory figures show pressure, not which setting or background program created it. Treat the graphs as narrowing the search to one layer of the system, then use the matching guide — <a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan</a> for renderer questions, <a href="poe2-driver-settings">Driver Settings</a> for control-panel options, <a href="poe2-input-lag-fix">Input Lag Fix</a> when frames look fine but controls feel late — to finish the job.</p>
+        <h2>Common Misreads</h2>
+        <ul>
+          <li><strong>Judging by average FPS alone.</strong> Two sessions can share an average while one is smooth and the other hitches constantly. The frame-time line separates them at a glance.</li>
+          <li><strong>Confusing ping with frame time.</strong> Both are shown in milliseconds and both make the game feel unresponsive, but they live in different graphs and have unrelated fixes.</li>
+          <li><strong>Treating a hideout reading as your real performance.</strong> Hideout load says little about a dense map; compare settings where you actually play.</li>
+          <li><strong>Panicking over a single spike.</strong> Zone transitions and first-time effects produce isolated long frames on healthy systems. Patterns matter; single events mostly do not.</li>
+        </ul>
+
+        <h2>Related Guides</h2>
+        <ul>
+          <li><a href="poe2-network-settings">Network Settings Guide</a> — when frame time is flat but the game rubber-bands</li>
+          <li><a href="poe2-ssd-vs-hdd">SSD vs HDD</a> — loading and asset-streaming behaviour</li>
+          <li><a href="poe2-cpu-bottleneck-fix">CPU Bottleneck Fix Guide</a> — when the CPU line climbs with the spikes</li>
+          <li><a href="poe2-ram-requirements">RAM Requirements Guide</a> — memory pressure over long sessions</li>
+          <li><a href="poe2-town-fps-fix">Town FPS Fix Guide</a> — why town and hideout readings mislead</li>
+          <li><a href="poe2-dx12-vs-vulkan">DX12 vs Vulkan</a> — renderer choice and frame delivery</li>
+          <li><a href="poe2-driver-settings">Driver Settings Guide</a> — control-panel options behind the graphs</li>
+          <li><a href="poe2-input-lag-fix">Input Lag Fix Guide</a> — when frames look fine but controls feel late</li>
+        </ul>
+
         <p class="text-sm text-[#8B949E]/60 mt-8">For the complete settings guide to fix what you find in the graphs, see our <a href="poe2-0-5-0-performance-guide">Ultimate 1.0.0 Performance Guide</a>.</p>
       </article>
     </div>
