@@ -5,6 +5,12 @@
 
 ## 未发布（进行中）
 
+### 2026-12-21 1.0.0c 口径清理
+- 首页过期开服横幅更新为 1.0 已上线 / 1.0.0c / Conquerors of Wraeclast（中英同步），Exiles HQ 入口文案更新。
+- 13 个指南页 1.0 语境错联赛名（Return of the Ancients / Runes of Aldur）改为 Conquerors of Wraeclast 或中性 1.0 表述；0.5.0b 历史页保留原样。
+- loot-filter 页加 1.0.0c 通货改名注（Crimson Copper/Leather/Silver → Sanguar Resin/Thread/Oil）；stuttering 页加 1.0.0c Hotfix 3 纹理卸载修复注。
+- sitemap.xml 本次改动页（含 5 篇扩写）lastmod 更新为 2026-12-21。
+
 ### 2026-12-21 薄指南扩写（AdSense 重审前预审跟进）
 - 背景：12 月 18 日预审发现 5 篇指南正文偏薄（controls/gsync/windows-11/dx12-vs-vulkan/performance-graph），赶在 12 月 25 日重审判断前扩写并留重新抓取时间。
 - 五篇正文扩至 1,245–1,422 词（article 口径）：只加可核实内容（选项含义、取舍逻辑、常见误区、排查步骤），无新增跑分/FPS 数字、无实测口吻；每篇补相关指南内链至 8–12 条（无后缀风格）。

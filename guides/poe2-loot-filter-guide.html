@@ -90,12 +90,13 @@
 
       <article class="glass-card p-6 md:p-10">
 
-        <p>A good loot filter is not optional in Path of Exile 2 endgame. Without one, your screen is filled with white and blue items, making it nearly impossible to spot valuable currency drops, rare items, and high-value bases. The 1.0.0 "Return of the Ancients" update adds the Runes of Aldur league mechanic, which introduces even more loot drops per map. This guide covers installing NeverSink's FilterBlade filters (the most popular PoE2 filter), customizing them, and writing your own filter rules for specific items.</p>
+        <p>A good loot filter is not optional in Path of Exile 2 endgame. Without one, your screen is filled with white and blue items, making it nearly impossible to spot valuable currency drops, rare items, and high-value bases. The 1.0.0 update adds the Conquerors of Wraeclast league mechanic, which introduces even more loot drops per map. This guide covers installing NeverSink's FilterBlade filters (the most popular PoE2 filter), customizing them, and writing your own filter rules for specific items.</p>
 
         <div class="glass p-4 md:p-5 rounded-xl my-8" style="border-left:3px solid var(--accent-green);">
           <p class="text-sm" style="margin-bottom:0;"><strong>Quick start:</strong> Download NeverSink's PoE2 loot filter from <a href="https://filterblade.xyz">FilterBlade.xyz</a>, place the <code>.filter</code> file in <code>Documents/My Games/Path of Exile 2/</code>, then enable it in-game from Settings &rarr; Gameplay &rarr; Item Filter.</p>
         </div>
 
+        <p><strong>1.0.0c note:</strong> the league crafting materials were renamed in 1.0.0c — Crimson Copper, Leather and Silver are now Sanguar Resin, Thread and Oil. If a custom filter rule still matches the old names, update it or those drops will not be highlighted.</p>
         <h2>Why You Need a Loot Filter</h2>
         <p>In a single juiced T16 map with Breach and Delirium, over 500 items can drop. Without a filter, you would see every single white, magic, and rare item render on screen. This is not just visually overwhelming &mdash; it also impacts performance. Each item label and minimap icon consumes rendering resources. A good filter hides junk items and highlights valuable ones, improving both your efficiency and your frame rate.</p>
         <p>PoE2 supports the same <code>.filter</code> file format as PoE1, so the community was able to port filters very quickly after Early Access launch. The 1.0.0 update adds 120+ new base types, so make sure your filter version is updated for the new content.</p>
@@ -164,7 +165,7 @@ Show
 	MinimapIcon 1 Yellow Diamond</code></pre>
 
         <h3>Custom Highlight for Runes (New in 1.0.0)</h3>
-        <pre><code># Runes of Aldur league: highlight rune drops
+        <pre><code># Conquerors of Wraeclast league: highlight league drops
 Show
 	Class == "Rune"
 	SetFontSize 36
