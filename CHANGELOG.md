@@ -5,6 +5,10 @@
 
 ## 未发布（进行中）
 
+### 2026-12-28 版本表述更新至 1.0.1 Hotfix 5
+- 首页横幅「now on 1.0.0c」更新为 1.0.1 Hotfix 5（中英同步），Exiles HQ 导流卡「Best settings for 1.0.0c」更新为 1.0.1。
+- 只改当前版本表述，不动设置结论；卡顿/loot 两篇历史性 1.0.0c 说明保留。
+
 ### 2026-12-21 1.0.0c 口径清理
 - 首页过期开服横幅更新为 1.0 已上线 / 1.0.0c / Conquerors of Wraeclast（中英同步），Exiles HQ 入口文案更新。
 - 13 个指南页 1.0 语境错联赛名（Return of the Ancients / Runes of Aldur）改为 Conquerors of Wraeclast 或中性 1.0 表述；0.5.0b 历史页保留原样。
