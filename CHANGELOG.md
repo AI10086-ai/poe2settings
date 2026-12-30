@@ -5,6 +5,11 @@
 
 ## 未发布（进行中）
 
+### 2026-12-30 AdSense 整改 B1 作者署名落地
+- About 页新增作者介绍（笔名 Colefinn，老板 2026-12-30 定），保留原有内容。
+- 22 篇现行指南标题下加署名行「By Colefinn · Updated December 30, 2026 · Reviewed against PoE2 1.0.1」（日期与各页 dateModified 一致），JSON-LD author 同步为 Colefinn（Person）。
+- 历史补丁页未加署名；未动 ads.txt / AdSense 代码 / 设置结论。
+
 ### 2026-12-30 AdSense 整改 A6 薄指南扩写
 - driver-settings / competitive-settings / best-endgame-settings 三篇各扩约 450–500 词（每游戏配置与驱动更新流程、可见性与验证方法、瓶颈诊断与组队缩放等可核实内容），无新增跑分数字、无实测口吻，补相关内链。
 - 三篇 dateModified 同步 2026-12-30。
