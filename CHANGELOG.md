@@ -5,6 +5,13 @@
 
 ## 未发布（进行中）
 
+### 2026-12-30 AdSense 整改 A1/A3/A4/A5（第 4 次拒绝后）
+- A1 首页内链补强：controls / gsync-freesync / windows-11-optimization / performance-graph-guide 四篇扩写指南加首页语境链接（dx12 原有）。
+- A3 /guides/ 标题计数 38 → 27，与正文/实际链接一致，页脚更新日期同步。
+- A5 版本口径统一 1.0.1 去 hotfix 编号：首页横幅、指南标题/meta/JSON-LD 的当前版本表述 1.0.0 → 1.0.1；历史补丁页与历史性说明保留。
+- A4 本次实际改动页的 JSON-LD dateModified 同步为 2026-12-30；未改动页日期不动，不造假。
+- sitemap 本次改动页 lastmod 更新。未动 ads.txt / AdSense 代码 / 设置结论。
+
 ### 2026-12-28 版本表述更新至 1.0.1 Hotfix 5
 - 首页横幅「now on 1.0.0c」更新为 1.0.1 Hotfix 5（中英同步），Exiles HQ 导流卡「Best settings for 1.0.0c」更新为 1.0.1。
 - 只改当前版本表述，不动设置结论；卡顿/loot 两篇历史性 1.0.0c 说明保留。
