@@ -5,6 +5,10 @@
 
 ## 未发布（进行中）
 
+### 2026-12-30 AdSense 整改 A6 薄指南扩写
+- driver-settings / competitive-settings / best-endgame-settings 三篇各扩约 450–500 词（每游戏配置与驱动更新流程、可见性与验证方法、瓶颈诊断与组队缩放等可核实内容），无新增跑分数字、无实测口吻，补相关内链。
+- 三篇 dateModified 同步 2026-12-30。
+
 ### 2026-12-30 AdSense 整改 A1/A3/A4/A5（第 4 次拒绝后）
 - A1 首页内链补强：controls / gsync-freesync / windows-11-optimization / performance-graph-guide 四篇扩写指南加首页语境链接（dx12 原有）。
 - A3 /guides/ 标题计数 38 → 27，与正文/实际链接一致，页脚更新日期同步。

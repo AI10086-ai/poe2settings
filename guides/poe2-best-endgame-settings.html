@@ -176,7 +176,23 @@
 
         <p class="text-sm text-[#8B949E]/60">Endgame mapping is where PoE2's performance is truly tested. Apply these settings before running your next juiced T16+ map. For additional GPU-specific guides, check our <a href="poe2-settings-mainstream-gpu">mainstream GPU</a>, <a href="poe2-settings-amd-radeon">AMD Radeon</a>, and <a href="poe2-settings-steam-deck-mac">Steam Deck & Mac</a> guides, or the <a href="/">Config Generator</a> for automatic optimization.</p>
 
-              <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">Performance figures throughout this guide are community-reported estimates, not controlled measurements by this site. Your results will vary with driver version, CPU and content.</p>
+              
+        <h2>Find Your Bottleneck Before Changing Settings</h2>
+        <p>Endgame stutter has three common causes and each has a different fix, so diagnose before you tweak. Open the in-game performance graph (F1) in the densest content you run. If GPU frame time is the long bar and it grows with pack size, you are GPU-bound and the video settings above are the right lever. If CPU frame time dominates — common in juiced maps with hundreds of monsters, corpses, and loot labels — lowering graphics further will not help much; reduce sound channels, tighten your loot filter so fewer labels render, and consider the CPU-focused steps in our <a href="poe2-cpu-bottleneck-fix">CPU bottleneck guide</a>. If both bars look fine but the game still hitches when new effects appear, suspect shader compilation or texture streaming: give the shader cache a session to rebuild after driver changes, and check the streaming pool sizing above.</p>
+        <p>Network latency is the fourth possibility and it imitates performance problems: rubber-banding with a smooth frame-time graph is a connection or gateway issue, not a settings issue, and no graphics change will fix it.</p>
+        <h2>Party Play Scales Differently</h2>
+        <p>Settings that hold 60 FPS solo can fall apart in a full party, because every additional player multiplies skill effects, MTX, auras, and loot. If you map in a group, build your profile for the group case: drop Global Illumination and shadows first, keep texture streaming high but the pool conservative, and agree on loot-filter strictness so the screen is not carpeted in labels. It is also worth deciding in advance who hosts and which gateway you use, since the worst connection in the party often sets the experience for everyone. Solo players can afford one notch higher on most settings than this guide's party-safe baseline.</p>
+        <h2>Resolution vs Settings: Which to Sacrifice First</h2>
+        <p>When you need more headroom, render scale is usually a better first sacrifice than texture quality. Dropping render resolution (or using an upscaler's quality mode) reduces GPU load across every effect at once while keeping textures and UI readable, whereas dropping texture streaming makes the whole game look muddy and can add pop-in. The exception is VRAM-limited cards: if you see textures reloading constantly or the game hitching when entering new areas, the streaming pool and texture settings are the problem and resolution will not save you. Change one thing, run the same map type, and watch frame time — not just the FPS counter — before changing the next.</p>
+        <h2>Session Hygiene for Long Mapping Sessions</h2>
+        <ul>
+          <li><strong>Restart the client between long sessions.</strong> Memory use creeps up over hours in most long-running game clients; a fresh start before a juiced-map session removes a whole class of late-session hitches.</li>
+          <li><strong>Close GPU-accelerated background apps</strong> you are not using — browsers and chat clients with hardware acceleration compete for the same GPU and encoder resources.</li>
+          <li><strong>Keep free space on the game drive.</strong> Shader caches grow large; a nearly full SSD slows cache writes and can turn into stutter.</li>
+          <li><strong>Note what changed.</strong> Patch days, driver updates, and filter edits all move performance; a one-line log makes regressions easy to attribute and revert.</li>
+        </ul>
+        <p>Related: <a href="poe2-town-fps-fix">town and hideout FPS fix</a>, <a href="poe2-driver-settings">driver control panel settings</a>, and <a href="poe2-performance-graph-guide">reading the F1 performance graph</a>.</p>
+        <p class="text-xs" style="color:var(--text-secondary);opacity:.6;margin-top:2rem;">Performance figures throughout this guide are community-reported estimates, not controlled measurements by this site. Your results will vary with driver version, CPU and content.</p>
       </article>
     </div>
   </main>
